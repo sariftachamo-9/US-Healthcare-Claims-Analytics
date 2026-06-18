@@ -1,0 +1,28 @@
+/* DAX Measures for Healthcare Claims Dashboard */
+
+Total Patients = COUNT('Patient_Claims'[PatientID])
+
+Total Cost = SUM('Patient_Claims'[TreatmentCost])
+
+Average Cost = AVERAGE('Patient_Claims'[TreatmentCost])
+
+Recovery Rate =
+DIVIDE(
+    CALCULATE(COUNTROWS('Patient_Claims'), 'Patient_Claims'[Outcome] = "Recovered"),
+    COUNTROWS('Patient_Claims')
+)
+
+Avg Stay =
+AVERAGEX(
+    'Patient_Claims',
+    DATEDIFF('Patient_Claims'[AdmissionDate], 'Patient_Claims'[DischargeDate], DAY)
+)
+
+Cost per Disease =
+CALCULATE([Total Cost], ALLEXCEPT('Patient_Claims', 'Patient_Claims'[Disease]))
+
+Cost per Hospital =
+CALCULATE([Total Cost], ALLEXCEPT('Patient_Claims', 'Patient_Claims'[Hospital]))
+
+Insurance Coverage % =
+DIVIDE(SUM('Patient_Claims'[InsuranceCovered]), [Total Cost])

@@ -1,0 +1,1001 @@
+PatientID,Age,Gender,State,Disease,Hospital,AdmissionDate,DischargeDate,TreatmentCost,InsuranceCovered,Outcome
+P0001,55,M,TX,Flu,County Hospital,2024-07-11,2024-07-25,5674.15,3269.53,Deceased
+P0002,59,M,TX,Asthma,County Hospital,2023-11-07,2023-11-16,10199.0,5798.53,Improved
+P0003,83,M,IL,Diabetes,Mercy Medical Center,2023-12-27,2024-01-10,12149.29,9586.04,Recovered
+P0004,24,M,IL,Flu,County Hospital,2023-07-09,2023-07-15,5294.05,2881.22,Recovered
+P0005,32,F,IL,Asthma,County Hospital,2023-03-21,2023-03-27,6529.13,4477.61,Recovered
+P0006,10,M,FL,Diabetes,General Hospital,2023-11-22,2023-12-03,1581.7,877.57,Recovered
+P0007,47,F,IL,Hypertension,City Health Center,2023-11-15,2023-11-22,9455.22,5400.22,Recovered
+P0008,0,F,FL,Heart Disease,City Health Center,2024-12-17,2024-12-22,11990.1,6060.33,Improved
+P0009,18,F,FL,Diabetes,Regional Medical Center,2023-12-06,2023-12-20,2276.59,1865.64,Recovered
+P0010,24,M,TX,Asthma,Regional Medical Center,2024-12-15,2024-12-27,2913.93,1763.97,Recovered
+P0011,21,F,NY,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-02-17,2023-03-02,5626.94,3482.36,Recovered
+P0012,67,M,FL,Hypertension,City Health Center,2023-09-09,2023-09-22,10857.62,8196.13,Improved
+P0013,49,F,CA,Heart Disease,Regional Medical Center,2024-08-09,2024-08-18,24210.01,18851.87,Recovered
+P0014,30,M,IL,Flu,General Hospital,2023-06-27,2023-07-02,15715.52,11919.55,Recovered
+P0015,87,M,NY,Chronic Obstructive Pulmonary Disease,General Hospital,2023-01-07,2023-01-20,3119.62,1605.05,Recovered
+P0016,70,M,NY,Flu,Mercy Medical Center,2024-09-15,2024-09-29,5349.63,2831.3,Deceased
+P0017,16,F,TX,Flu,City Health Center,2023-12-17,2023-12-22,13800.25,8413.9,Recovered
+P0018,81,F,NY,Flu,County Hospital,2023-10-03,2023-10-09,2036.98,1237.68,Recovered
+P0019,56,M,FL,Hypertension,County Hospital,2023-01-31,2023-02-06,2102.06,1626.19,Recovered
+P0020,32,F,CA,Heart Disease,Mercy Medical Center,2023-08-17,2023-08-18,14568.42,9440.87,Recovered
+P0021,53,F,CA,Diabetes,City Health Center,2024-07-12,2024-07-16,7291.61,4140.61,Recovered
+P0022,1,M,TX,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-10-28,2023-11-10,5002.5,3121.11,Recovered
+P0023,44,F,IL,Diabetes,Regional Medical Center,2024-05-30,2024-06-12,4070.93,2880.84,Recovered
+P0024,85,F,NY,Chronic Obstructive Pulmonary Disease,County Hospital,2023-07-07,2023-07-14,2121.1,1155.23,Recovered
+P0025,52,F,FL,Flu,City Health Center,2023-10-02,2023-10-10,10856.98,9318.81,Recovered
+P0026,80,M,IL,Flu,General Hospital,2023-06-19,2023-06-21,12823.45,8402.84,Recovered
+P0027,32,F,FL,Hypertension,County Hospital,2023-02-14,2023-02-26,10864.54,8048.28,Recovered
+P0028,37,F,TX,Heart Disease,County Hospital,2023-07-03,2023-07-17,2531.47,2018.83,Recovered
+P0029,65,M,NY,Heart Disease,City Health Center,2023-01-04,2023-01-17,28670.53,20906.4,Recovered
+P0030,73,F,NY,Heart Disease,City Health Center,2024-09-16,2024-09-23,1579.09,1110.37,Recovered
+P0031,2,F,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2024-05-30,2024-06-07,15100.84,8546.49,Recovered
+P0032,21,F,FL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-01-17,2023-01-21,11082.42,6595.32,Recovered
+P0033,70,M,TX,Asthma,General Hospital,2023-07-11,2023-07-15,7122.04,5494.89,Improved
+P0034,77,F,NY,Hypertension,City Health Center,2024-04-28,2024-05-04,7717.65,3918.15,Recovered
+P0035,51,M,NY,Chronic Obstructive Pulmonary Disease,General Hospital,2023-05-20,2023-05-24,6619.38,4454.85,Recovered
+P0036,7,M,IL,Asthma,Mercy Medical Center,2023-03-19,2023-04-03,2359.46,1670.34,Recovered
+P0037,75,M,CA,Hypertension,Mercy Medical Center,2024-01-30,2024-02-11,46089.31,27201.28,Recovered
+P0038,87,F,NY,Chronic Obstructive Pulmonary Disease,General Hospital,2023-07-17,2023-07-30,4317.0,2200.87,Recovered
+P0039,69,M,IL,Asthma,Mercy Medical Center,2024-11-14,2024-11-17,3481.07,2639.47,Improved
+P0040,54,M,IL,Diabetes,Mercy Medical Center,2024-12-19,2024-12-20,3568.18,3105.08,Improved
+P0041,88,F,IL,Flu,County Hospital,2023-10-15,2023-10-26,9343.88,4959.06,Recovered
+P0042,31,F,FL,Asthma,Regional Medical Center,2024-11-12,2024-11-26,2503.0,1811.49,Recovered
+P0043,16,F,CA,Chronic Obstructive Pulmonary Disease,County Hospital,2024-05-01,2024-05-05,9584.66,7289.6,Recovered
+P0044,51,M,FL,Heart Disease,Mercy Medical Center,2024-03-28,2024-04-04,7754.51,3892.75,Recovered
+P0045,46,M,TX,Heart Disease,General Hospital,2024-11-04,2024-11-10,15214.98,10846.04,Recovered
+P0046,82,F,CA,Flu,County Hospital,2023-08-04,2023-08-08,5338.39,3325.17,Recovered
+P0047,26,M,TX,Flu,City Health Center,2024-04-11,2024-04-21,5147.54,2882.34,Recovered
+P0048,61,M,FL,Diabetes,Regional Medical Center,2023-05-06,2023-05-07,3975.41,2230.07,Recovered
+P0049,18,M,FL,Hypertension,City Health Center,2023-10-12,2023-10-17,6911.26,5589.8,Improved
+P0050,25,F,CA,Hypertension,Mercy Medical Center,2024-02-24,2024-02-27,1436.18,1102.56,Deceased
+P0051,26,F,IL,Asthma,City Health Center,2023-05-05,2023-05-14,15065.92,8986.68,Recovered
+P0052,36,M,FL,Heart Disease,General Hospital,2024-05-22,2024-05-31,5210.44,4624.25,Recovered
+P0053,35,M,TX,Flu,City Health Center,2023-09-17,2023-09-24,2047.87,1731.25,Improved
+P0054,78,M,IL,Hypertension,General Hospital,2024-05-04,2024-05-08,1678.95,1363.29,Recovered
+P0055,12,F,NY,Heart Disease,County Hospital,2023-12-03,2023-12-04,3192.42,2610.29,Recovered
+P0056,72,M,FL,Diabetes,Regional Medical Center,2023-09-01,2023-09-13,12624.9,9421.41,Recovered
+P0057,42,M,NY,Heart Disease,County Hospital,2024-04-02,2024-04-14,1668.41,1018.98,Recovered
+P0058,80,F,TX,Chronic Obstructive Pulmonary Disease,General Hospital,2023-12-08,2023-12-12,2609.38,2318.71,Recovered
+P0059,86,F,IL,Asthma,County Hospital,2024-03-25,2024-04-04,7773.62,6186.74,Improved
+P0060,35,F,TX,Chronic Obstructive Pulmonary Disease,City Health Center,2023-10-28,2023-11-02,1419.16,1070.07,Recovered
+P0061,1,F,IL,Diabetes,Regional Medical Center,2024-11-22,2024-11-30,3280.1,2522.65,Recovered
+P0062,59,F,IL,Diabetes,Regional Medical Center,2024-07-23,2024-08-01,487.86,433.59,Recovered
+P0063,64,F,CA,Chronic Obstructive Pulmonary Disease,General Hospital,2024-03-31,2024-04-14,10105.23,5447.96,Recovered
+P0064,5,F,TX,Flu,General Hospital,2024-12-08,2024-12-20,2723.52,2010.68,Recovered
+P0065,52,M,NY,Heart Disease,County Hospital,2023-08-24,2023-08-26,2396.6,2085.68,Recovered
+P0066,23,F,TX,Diabetes,Regional Medical Center,2023-11-08,2023-11-13,21403.59,14547.12,Recovered
+P0067,46,F,FL,Heart Disease,City Health Center,2023-08-21,2023-08-27,32725.21,27616.98,Recovered
+P0068,43,M,IL,Heart Disease,General Hospital,2024-02-17,2024-02-24,10786.44,9428.92,Deceased
+P0069,55,M,FL,Chronic Obstructive Pulmonary Disease,County Hospital,2024-06-25,2024-06-30,3098.22,2244.87,Recovered
+P0070,87,F,CA,Hypertension,Mercy Medical Center,2024-03-05,2024-03-17,4616.54,3295.51,Recovered
+P0071,60,F,TX,Diabetes,City Health Center,2023-02-01,2023-02-08,2847.08,2208.77,Recovered
+P0072,85,M,FL,Hypertension,County Hospital,2023-07-26,2023-07-28,3663.55,2104.04,Improved
+P0073,13,M,FL,Heart Disease,County Hospital,2023-12-09,2023-12-15,1419.9,1010.67,Improved
+P0074,73,F,FL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-05-18,2024-05-25,714.16,412.66,Improved
+P0075,72,F,CA,Hypertension,General Hospital,2024-07-24,2024-07-28,14143.33,11465.64,Deceased
+P0076,31,F,IL,Hypertension,Regional Medical Center,2023-05-08,2023-05-17,2241.66,1342.02,Deceased
+P0077,33,F,CA,Asthma,County Hospital,2024-04-30,2024-05-14,7003.27,3848.86,Recovered
+P0078,34,F,TX,Asthma,General Hospital,2024-04-14,2024-04-21,1865.68,1073.1,Recovered
+P0079,66,F,NY,Diabetes,Regional Medical Center,2023-01-06,2023-01-21,11989.66,7436.16,Recovered
+P0080,79,M,IL,Asthma,City Health Center,2023-05-07,2023-05-20,6502.64,5784.67,Recovered
+P0081,3,F,NY,Heart Disease,General Hospital,2024-11-06,2024-11-13,2167.31,1157.16,Recovered
+P0082,2,M,FL,Heart Disease,City Health Center,2023-07-27,2023-08-09,1182.37,926.15,Recovered
+P0083,80,M,FL,Heart Disease,Regional Medical Center,2023-06-21,2023-06-23,1849.74,1623.0,Recovered
+P0084,32,M,NY,Hypertension,General Hospital,2024-05-23,2024-05-26,2449.8,1359.76,Recovered
+P0085,64,M,TX,Asthma,County Hospital,2024-11-30,2024-12-13,4627.67,3233.07,Recovered
+P0086,62,M,TX,Hypertension,County Hospital,2023-06-10,2023-06-19,10009.57,5882.6,Recovered
+P0087,40,F,FL,Heart Disease,County Hospital,2023-03-27,2023-03-28,5089.72,4556.4,Recovered
+P0088,60,F,CA,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-11-05,2024-11-11,6078.76,5405.92,Deceased
+P0089,23,M,CA,Asthma,General Hospital,2023-05-04,2023-05-11,8300.96,4158.65,Improved
+P0090,74,M,TX,Flu,General Hospital,2023-11-15,2023-11-23,13222.72,9491.82,Recovered
+P0091,68,M,TX,Asthma,County Hospital,2024-07-22,2024-07-28,34453.95,28745.94,Recovered
+P0092,0,M,CA,Diabetes,Mercy Medical Center,2024-12-02,2024-12-05,4188.99,3714.13,Recovered
+P0093,40,F,TX,Flu,Regional Medical Center,2024-07-08,2024-07-11,4429.54,2938.18,Recovered
+P0094,15,F,IL,Asthma,City Health Center,2023-01-27,2023-02-04,8189.18,7189.22,Improved
+P0095,76,M,NY,Diabetes,Regional Medical Center,2023-05-28,2023-05-31,912.98,456.8,Deceased
+P0096,83,F,CA,Hypertension,Mercy Medical Center,2024-08-17,2024-08-19,5663.31,3199.82,Recovered
+P0097,72,F,TX,Diabetes,City Health Center,2024-03-17,2024-04-01,3376.76,2846.16,Recovered
+P0098,12,F,NY,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-03-07,2024-03-10,3574.77,2495.42,Recovered
+P0099,54,F,CA,Hypertension,Mercy Medical Center,2024-12-22,2024-12-31,450.03,344.24,Deceased
+P0100,42,M,NY,Heart Disease,General Hospital,2024-04-29,2024-04-30,1737.89,1520.51,Recovered
+P0101,54,F,IL,Hypertension,Regional Medical Center,2023-08-22,2023-08-23,6063.05,3797.79,Recovered
+P0102,83,F,NY,Flu,County Hospital,2023-12-24,2023-12-28,13525.04,10823.64,Improved
+P0103,62,F,FL,Diabetes,City Health Center,2024-09-29,2024-10-14,4894.34,4201.21,Recovered
+P0104,68,M,CA,Heart Disease,Regional Medical Center,2024-06-28,2024-07-11,16943.4,13742.75,Recovered
+P0105,82,M,NY,Chronic Obstructive Pulmonary Disease,General Hospital,2023-04-30,2023-05-01,5156.01,3291.88,Improved
+P0106,18,F,NY,Asthma,Regional Medical Center,2024-08-06,2024-08-15,16778.71,9831.63,Recovered
+P0107,35,F,FL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-11-30,2023-12-13,9038.79,7094.67,Recovered
+P0108,57,F,FL,Asthma,Regional Medical Center,2023-09-16,2023-09-29,2817.65,2482.75,Improved
+P0109,7,M,CA,Flu,City Health Center,2023-05-04,2023-05-13,12112.74,6864.05,Recovered
+P0110,43,M,CA,Hypertension,Regional Medical Center,2024-09-29,2024-09-30,6467.02,3852.74,Recovered
+P0111,43,M,IL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-03-23,2023-04-07,3516.85,3013.63,Recovered
+P0112,17,M,TX,Heart Disease,Regional Medical Center,2023-10-19,2023-11-01,3823.44,2489.58,Recovered
+P0113,34,F,IL,Diabetes,City Health Center,2024-07-14,2024-07-15,36388.24,28584.61,Recovered
+P0114,3,F,IL,Asthma,County Hospital,2023-02-15,2023-02-20,4342.29,2892.8,Recovered
+P0115,26,M,TX,Heart Disease,Regional Medical Center,2023-03-09,2023-03-13,15175.97,7999.21,Recovered
+P0116,13,F,FL,Chronic Obstructive Pulmonary Disease,City Health Center,2024-10-29,2024-11-10,4557.06,2474.76,Recovered
+P0117,51,M,FL,Chronic Obstructive Pulmonary Disease,City Health Center,2023-01-12,2023-01-25,12478.55,9733.03,Recovered
+P0118,70,M,NY,Hypertension,City Health Center,2023-06-30,2023-07-02,15769.34,11908.66,Recovered
+P0119,83,M,CA,Hypertension,Regional Medical Center,2023-09-14,2023-09-20,23440.21,12043.28,Recovered
+P0120,13,M,FL,Diabetes,City Health Center,2023-12-03,2023-12-17,6265.35,4423.47,Improved
+P0121,20,F,NY,Flu,County Hospital,2023-09-02,2023-09-13,3842.99,3157.03,Recovered
+P0122,61,F,TX,Heart Disease,General Hospital,2023-10-19,2023-10-20,2788.99,2254.93,Recovered
+P0123,1,M,CA,Asthma,County Hospital,2024-03-20,2024-04-04,15142.21,11571.23,Recovered
+P0124,64,M,IL,Diabetes,County Hospital,2024-05-18,2024-05-27,10203.0,7589.99,Recovered
+P0125,80,M,CA,Flu,General Hospital,2023-07-13,2023-07-15,1647.01,1053.4,Recovered
+P0126,13,F,IL,Asthma,Mercy Medical Center,2023-05-27,2023-06-09,6012.58,3796.12,Improved
+P0127,6,F,NY,Heart Disease,Regional Medical Center,2023-12-01,2023-12-09,6310.09,5396.35,Improved
+P0128,27,F,CA,Heart Disease,County Hospital,2024-10-19,2024-10-20,19053.48,15261.97,Recovered
+P0129,44,M,CA,Heart Disease,Regional Medical Center,2023-10-16,2023-10-31,9101.04,7519.64,Improved
+P0130,19,M,NY,Heart Disease,General Hospital,2024-09-18,2024-09-19,1042.2,922.87,Recovered
+P0131,75,F,CA,Flu,Mercy Medical Center,2023-12-23,2024-01-05,6153.24,3771.65,Recovered
+P0132,84,F,IL,Flu,Mercy Medical Center,2023-04-22,2023-04-25,5725.54,4770.23,Improved
+P0133,47,F,IL,Flu,County Hospital,2024-09-15,2024-09-21,6577.03,3590.06,Recovered
+P0134,26,F,TX,Heart Disease,Regional Medical Center,2023-08-23,2023-08-25,3614.48,2338.91,Recovered
+P0135,6,M,IL,Hypertension,General Hospital,2023-09-06,2023-09-13,1433.89,1151.5,Recovered
+P0136,32,F,IL,Heart Disease,City Health Center,2024-06-15,2024-06-21,3009.64,1675.95,Recovered
+P0137,79,M,CA,Flu,Mercy Medical Center,2023-05-06,2023-05-20,3630.4,2219.53,Recovered
+P0138,47,F,TX,Diabetes,Mercy Medical Center,2023-06-04,2023-06-15,6660.7,4776.76,Recovered
+P0139,30,F,NY,Asthma,Regional Medical Center,2023-06-20,2023-07-01,13590.35,6828.68,Deceased
+P0140,70,M,TX,Heart Disease,General Hospital,2023-08-17,2023-08-29,4398.18,3141.49,Improved
+P0141,62,M,NY,Hypertension,General Hospital,2024-09-17,2024-09-22,7066.57,3696.13,Recovered
+P0142,37,M,TX,Asthma,County Hospital,2024-09-28,2024-10-12,6845.2,3548.9,Recovered
+P0143,3,M,FL,Diabetes,Regional Medical Center,2023-06-23,2023-06-26,4842.16,2838.17,Recovered
+P0144,52,M,IL,Diabetes,General Hospital,2024-05-13,2024-05-14,2666.38,2233.63,Recovered
+P0145,47,M,TX,Flu,Mercy Medical Center,2023-06-02,2023-06-11,1241.86,944.04,Recovered
+P0146,65,F,CA,Flu,County Hospital,2023-11-24,2023-12-07,5705.07,3193.84,Recovered
+P0147,26,F,FL,Heart Disease,Mercy Medical Center,2023-05-07,2023-05-13,1927.3,1631.91,Recovered
+P0148,25,M,IL,Heart Disease,City Health Center,2024-05-15,2024-05-24,4913.06,3244.11,Improved
+P0149,42,M,IL,Heart Disease,Mercy Medical Center,2023-05-15,2023-05-25,3885.41,2258.48,Recovered
+P0150,15,F,TX,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-11-24,2024-12-03,4477.86,3678.07,Recovered
+P0151,1,F,FL,Hypertension,Regional Medical Center,2023-08-16,2023-08-22,3704.31,2058.55,Deceased
+P0152,8,M,IL,Heart Disease,Regional Medical Center,2023-06-24,2023-07-09,4286.23,3009.87,Recovered
+P0153,29,M,FL,Hypertension,City Health Center,2023-06-15,2023-06-24,15027.84,8820.62,Recovered
+P0154,64,F,CA,Asthma,General Hospital,2023-07-25,2023-08-05,7929.52,4289.28,Recovered
+P0155,90,M,NY,Diabetes,Regional Medical Center,2024-01-29,2024-02-11,1696.44,1283.56,Recovered
+P0156,75,M,CA,Heart Disease,Regional Medical Center,2023-04-15,2023-04-20,8142.31,4698.5,Recovered
+P0157,7,F,IL,Heart Disease,General Hospital,2024-12-24,2024-12-25,3682.16,2244.74,Recovered
+P0158,68,F,NY,Asthma,County Hospital,2023-01-06,2023-01-21,6303.13,4411.43,Improved
+P0159,46,F,TX,Diabetes,City Health Center,2023-09-01,2023-09-13,1889.68,1056.31,Improved
+P0160,79,M,CA,Flu,General Hospital,2024-01-04,2024-01-11,9092.96,5416.72,Recovered
+P0161,8,M,NY,Chronic Obstructive Pulmonary Disease,City Health Center,2024-11-24,2024-11-28,12394.9,6436.62,Improved
+P0162,88,F,CA,Hypertension,Mercy Medical Center,2023-04-11,2023-04-25,5786.9,3274.62,Improved
+P0163,26,M,TX,Diabetes,City Health Center,2023-02-26,2023-03-12,7619.27,6840.05,Recovered
+P0164,8,F,NY,Asthma,Mercy Medical Center,2023-11-20,2023-11-29,11764.14,7645.87,Recovered
+P0165,46,F,FL,Asthma,General Hospital,2024-04-15,2024-04-24,1796.35,1009.82,Recovered
+P0166,47,F,IL,Diabetes,Regional Medical Center,2023-04-17,2023-04-25,4944.55,3425.55,Recovered
+P0167,87,F,TX,Flu,General Hospital,2024-11-15,2024-11-21,8999.54,8069.04,Recovered
+P0168,81,M,NY,Heart Disease,Regional Medical Center,2023-10-13,2023-10-22,2804.78,2441.45,Recovered
+P0169,35,M,FL,Diabetes,Regional Medical Center,2024-08-21,2024-09-05,8988.26,5251.25,Recovered
+P0170,72,F,FL,Heart Disease,General Hospital,2023-03-20,2023-03-26,8900.69,7778.78,Recovered
+P0171,1,M,IL,Diabetes,Regional Medical Center,2023-10-18,2023-10-19,7417.3,3835.71,Recovered
+P0172,82,F,TX,Asthma,County Hospital,2023-01-16,2023-01-22,2920.2,2380.3,Recovered
+P0173,27,M,FL,Diabetes,Mercy Medical Center,2023-12-19,2023-12-20,3449.5,2598.6,Improved
+P0174,12,F,CA,Flu,Regional Medical Center,2023-12-25,2024-01-08,5853.43,2975.11,Recovered
+P0175,56,F,TX,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-03-14,2024-03-29,6876.23,5151.8,Deceased
+P0176,67,M,TX,Hypertension,City Health Center,2024-09-12,2024-09-26,4445.41,2738.32,Improved
+P0177,44,M,FL,Diabetes,Regional Medical Center,2023-02-15,2023-02-16,6935.02,4641.48,Deceased
+P0178,43,F,TX,Asthma,General Hospital,2024-09-26,2024-09-28,7497.71,4040.81,Improved
+P0179,82,M,FL,Heart Disease,General Hospital,2024-02-20,2024-02-22,2960.83,2300.44,Recovered
+P0180,47,F,IL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-04-07,2023-04-12,5845.62,3762.27,Deceased
+P0181,39,M,IL,Heart Disease,Regional Medical Center,2024-03-28,2024-04-02,10996.38,8039.97,Recovered
+P0182,31,F,NY,Heart Disease,County Hospital,2024-05-02,2024-05-03,23059.14,18195.86,Recovered
+P0183,32,F,CA,Chronic Obstructive Pulmonary Disease,County Hospital,2024-01-07,2024-01-21,2793.81,1874.21,Recovered
+P0184,31,F,CA,Diabetes,Regional Medical Center,2024-07-13,2024-07-24,1390.03,813.99,Recovered
+P0185,56,M,FL,Heart Disease,City Health Center,2023-11-06,2023-11-20,806.07,509.2,Improved
+P0186,4,M,IL,Diabetes,Regional Medical Center,2023-01-15,2023-01-17,3896.37,3281.95,Recovered
+P0187,10,F,IL,Flu,Mercy Medical Center,2024-07-02,2024-07-13,1859.3,1129.69,Recovered
+P0188,31,F,CA,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-01-21,2024-01-25,2762.79,1914.89,Recovered
+P0189,72,F,FL,Chronic Obstructive Pulmonary Disease,City Health Center,2024-01-04,2024-01-06,3633.23,2445.82,Recovered
+P0190,30,F,FL,Hypertension,County Hospital,2023-01-01,2023-01-06,5048.99,3796.83,Improved
+P0191,56,F,FL,Asthma,Regional Medical Center,2024-02-22,2024-03-01,1172.22,809.34,Recovered
+P0192,14,F,TX,Hypertension,General Hospital,2023-06-07,2023-06-21,5483.42,4689.95,Improved
+P0193,18,M,FL,Heart Disease,Regional Medical Center,2024-01-23,2024-01-31,10811.83,8014.51,Recovered
+P0194,55,F,IL,Asthma,County Hospital,2024-05-13,2024-05-28,3581.47,2570.54,Recovered
+P0195,38,F,IL,Diabetes,General Hospital,2023-05-18,2023-05-31,6783.78,4335.97,Improved
+P0196,40,M,CA,Asthma,Regional Medical Center,2024-01-26,2024-02-08,5523.06,3143.91,Recovered
+P0197,65,M,FL,Chronic Obstructive Pulmonary Disease,General Hospital,2024-05-07,2024-05-19,3363.34,2504.56,Deceased
+P0198,63,M,CA,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-11-07,2024-11-08,6031.62,5337.65,Recovered
+P0199,33,F,FL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-12-24,2023-12-25,21461.21,18708.85,Recovered
+P0200,3,F,FL,Diabetes,County Hospital,2024-05-29,2024-06-10,10184.85,5488.23,Recovered
+P0201,27,M,NY,Hypertension,Mercy Medical Center,2023-08-07,2023-08-17,1579.5,971.15,Recovered
+P0202,14,M,FL,Diabetes,County Hospital,2024-02-29,2024-03-09,6362.09,5619.62,Recovered
+P0203,41,M,NY,Hypertension,City Health Center,2024-01-21,2024-02-03,7536.42,6291.77,Recovered
+P0204,88,M,CA,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-01-19,2024-02-03,3980.98,3200.5,Improved
+P0205,50,F,TX,Chronic Obstructive Pulmonary Disease,General Hospital,2024-10-03,2024-10-04,37276.34,24238.9,Recovered
+P0206,65,M,FL,Asthma,County Hospital,2023-08-27,2023-09-04,3748.73,2486.41,Recovered
+P0207,60,M,IL,Diabetes,City Health Center,2023-02-16,2023-02-24,3536.43,1921.18,Recovered
+P0208,29,F,FL,Asthma,City Health Center,2023-05-02,2023-05-16,4157.77,2943.58,Recovered
+P0209,50,M,FL,Asthma,Regional Medical Center,2024-03-18,2024-04-01,3179.52,1925.77,Recovered
+P0210,36,F,IL,Asthma,City Health Center,2024-01-17,2024-01-23,3539.46,3024.1,Recovered
+P0211,15,M,TX,Asthma,Mercy Medical Center,2024-10-24,2024-11-07,7139.35,4704.13,Recovered
+P0212,82,F,IL,Asthma,Mercy Medical Center,2024-06-06,2024-06-20,5598.9,3372.96,Recovered
+P0213,21,M,CA,Flu,Mercy Medical Center,2024-06-18,2024-06-20,6639.69,5246.89,Recovered
+P0214,61,F,TX,Asthma,Mercy Medical Center,2023-03-01,2023-03-15,22564.55,18293.29,Improved
+P0215,34,M,CA,Flu,City Health Center,2024-12-25,2025-01-01,25626.77,18028.81,Recovered
+P0216,54,F,FL,Asthma,City Health Center,2024-06-13,2024-06-15,4223.15,2844.9,Recovered
+P0217,51,M,TX,Asthma,Regional Medical Center,2023-04-01,2023-04-15,1582.73,1398.21,Recovered
+P0218,9,F,IL,Asthma,General Hospital,2023-05-15,2023-05-28,2277.46,1539.26,Recovered
+P0219,41,M,FL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-11-22,2023-12-01,7262.91,5033.85,Recovered
+P0220,82,F,IL,Diabetes,General Hospital,2023-09-29,2023-10-08,2654.49,1472.61,Recovered
+P0221,32,M,IL,Chronic Obstructive Pulmonary Disease,City Health Center,2023-04-15,2023-04-17,6341.43,5602.93,Deceased
+P0222,7,F,TX,Asthma,County Hospital,2024-11-26,2024-12-09,15631.67,10801.55,Improved
+P0223,17,F,IL,Asthma,County Hospital,2024-01-12,2024-01-22,12953.74,10617.6,Improved
+P0224,63,F,IL,Diabetes,Regional Medical Center,2024-05-07,2024-05-12,8541.95,6750.7,Recovered
+P0225,62,F,IL,Hypertension,Mercy Medical Center,2024-02-15,2024-02-28,7496.37,5363.73,Recovered
+P0226,78,M,NY,Hypertension,City Health Center,2023-04-12,2023-04-17,5025.24,4468.23,Recovered
+P0227,83,M,CA,Asthma,General Hospital,2023-05-13,2023-05-20,6257.58,3465.23,Recovered
+P0228,44,M,NY,Diabetes,Regional Medical Center,2023-03-24,2023-03-29,2306.41,2027.91,Recovered
+P0229,51,M,TX,Flu,General Hospital,2024-09-07,2024-09-17,5435.07,3111.25,Recovered
+P0230,88,M,FL,Flu,County Hospital,2023-05-08,2023-05-22,5441.31,4065.86,Recovered
+P0231,5,F,TX,Diabetes,Regional Medical Center,2023-03-31,2023-04-09,11769.37,8600.87,Deceased
+P0232,59,F,CA,Heart Disease,Mercy Medical Center,2024-09-29,2024-10-06,5430.01,4334.33,Recovered
+P0233,50,F,IL,Flu,County Hospital,2023-08-31,2023-09-05,1526.24,1308.92,Improved
+P0234,2,M,IL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-11-13,2023-11-24,7814.67,3918.13,Recovered
+P0235,16,F,IL,Chronic Obstructive Pulmonary Disease,City Health Center,2023-02-10,2023-02-17,4909.71,3497.85,Recovered
+P0236,30,F,TX,Asthma,County Hospital,2024-09-14,2024-09-25,4016.72,2263.2,Recovered
+P0237,25,M,NY,Flu,General Hospital,2023-01-10,2023-01-22,5171.43,4332.25,Deceased
+P0238,90,F,FL,Diabetes,City Health Center,2023-11-26,2023-11-27,5615.04,3048.76,Recovered
+P0239,13,F,CA,Flu,Mercy Medical Center,2023-03-26,2023-03-31,3777.41,2752.11,Recovered
+P0240,73,F,CA,Diabetes,Regional Medical Center,2023-07-13,2023-07-16,1285.58,1148.25,Recovered
+P0241,53,M,FL,Diabetes,City Health Center,2024-04-17,2024-04-22,3341.81,2134.15,Recovered
+P0242,44,F,FL,Diabetes,City Health Center,2023-07-02,2023-07-14,17630.5,14705.78,Recovered
+P0243,89,F,FL,Flu,City Health Center,2024-06-28,2024-06-30,3314.94,2030.91,Improved
+P0244,63,M,NY,Hypertension,General Hospital,2024-07-21,2024-08-04,23054.04,15898.56,Deceased
+P0245,22,M,TX,Chronic Obstructive Pulmonary Disease,General Hospital,2023-03-20,2023-03-29,2482.19,1986.33,Recovered
+P0246,81,M,FL,Asthma,City Health Center,2024-08-30,2024-09-10,1844.85,1164.89,Recovered
+P0247,45,M,TX,Diabetes,County Hospital,2024-12-28,2025-01-11,4191.52,3722.05,Recovered
+P0248,28,M,NY,Heart Disease,City Health Center,2024-01-19,2024-01-30,10021.89,7465.73,Recovered
+P0249,59,M,CA,Diabetes,Regional Medical Center,2023-06-30,2023-07-02,7879.44,6008.59,Recovered
+P0250,44,M,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-11-13,2023-11-25,1492.64,853.9,Recovered
+P0251,45,M,IL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-09-02,2023-09-12,5067.16,3885.98,Recovered
+P0252,51,F,IL,Asthma,County Hospital,2023-05-31,2023-06-10,4486.67,2953.24,Deceased
+P0253,36,M,NY,Asthma,County Hospital,2023-06-09,2023-06-23,26138.64,19630.01,Recovered
+P0254,33,F,CA,Hypertension,General Hospital,2023-08-29,2023-09-10,3086.1,2607.46,Recovered
+P0255,25,M,FL,Diabetes,General Hospital,2023-10-22,2023-10-26,4153.46,2223.63,Recovered
+P0256,89,M,TX,Hypertension,City Health Center,2024-05-13,2024-05-28,1225.6,929.58,Recovered
+P0257,21,M,IL,Hypertension,Regional Medical Center,2023-02-28,2023-03-07,5909.73,4619.59,Deceased
+P0258,9,M,FL,Asthma,General Hospital,2024-06-09,2024-06-24,8817.14,7848.05,Recovered
+P0259,49,M,TX,Hypertension,General Hospital,2024-11-09,2024-11-10,3820.37,2380.46,Recovered
+P0260,44,F,IL,Chronic Obstructive Pulmonary Disease,General Hospital,2024-10-02,2024-10-17,6144.99,5314.23,Recovered
+P0261,32,F,FL,Diabetes,County Hospital,2023-09-28,2023-10-12,4555.7,3661.34,Improved
+P0262,77,M,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2024-10-03,2024-10-15,1328.6,972.07,Recovered
+P0263,4,F,IL,Asthma,General Hospital,2023-08-30,2023-09-08,8893.19,7223.57,Recovered
+P0264,6,M,IL,Heart Disease,County Hospital,2024-11-10,2024-11-25,668.18,493.61,Recovered
+P0265,16,F,FL,Diabetes,Mercy Medical Center,2024-02-02,2024-02-06,2182.44,1719.35,Recovered
+P0266,44,F,IL,Hypertension,Regional Medical Center,2024-12-01,2024-12-05,4119.81,3582.3,Recovered
+P0267,87,F,FL,Diabetes,City Health Center,2024-01-08,2024-01-10,5723.07,4491.43,Recovered
+P0268,87,M,IL,Hypertension,City Health Center,2024-04-18,2024-05-03,13167.61,6930.25,Recovered
+P0269,60,M,CA,Diabetes,General Hospital,2023-01-10,2023-01-16,5992.95,4549.46,Improved
+P0270,68,F,TX,Flu,General Hospital,2023-08-21,2023-09-03,8763.59,7378.5,Recovered
+P0271,3,M,TX,Asthma,City Health Center,2023-03-30,2023-04-13,6475.82,4312.21,Improved
+P0272,3,F,NY,Heart Disease,City Health Center,2023-04-07,2023-04-14,1318.74,882.64,Recovered
+P0273,71,F,FL,Flu,Mercy Medical Center,2024-01-21,2024-01-29,7682.47,4927.77,Recovered
+P0274,68,F,IL,Chronic Obstructive Pulmonary Disease,General Hospital,2023-09-11,2023-09-14,12225.78,6513.44,Recovered
+P0275,21,F,CA,Diabetes,Mercy Medical Center,2023-09-20,2023-10-01,8166.0,5457.45,Recovered
+P0276,83,F,TX,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-04-14,2024-04-15,13846.77,12258.64,Recovered
+P0277,31,M,NY,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-10-22,2023-11-02,3221.6,2331.19,Recovered
+P0278,42,F,NY,Asthma,City Health Center,2023-12-06,2023-12-13,6884.75,5652.67,Recovered
+P0279,40,F,NY,Heart Disease,Regional Medical Center,2023-03-03,2023-03-04,3291.08,2059.88,Recovered
+P0280,65,M,TX,Asthma,County Hospital,2023-11-09,2023-11-15,588.14,405.56,Recovered
+P0281,56,F,TX,Heart Disease,Mercy Medical Center,2023-03-04,2023-03-14,17464.49,9952.85,Improved
+P0282,15,M,CA,Asthma,Regional Medical Center,2024-03-09,2024-03-17,14874.27,12115.84,Recovered
+P0283,87,F,TX,Diabetes,City Health Center,2024-03-05,2024-03-19,14192.63,12084.56,Recovered
+P0284,1,F,TX,Heart Disease,City Health Center,2023-05-10,2023-05-24,7269.35,3815.48,Recovered
+P0285,1,F,FL,Diabetes,Mercy Medical Center,2023-09-13,2023-09-17,1175.95,648.71,Recovered
+P0286,18,M,IL,Asthma,County Hospital,2023-07-02,2023-07-12,26484.82,21225.73,Recovered
+P0287,63,M,NY,Diabetes,Mercy Medical Center,2024-05-16,2024-05-30,3444.59,2684.88,Recovered
+P0288,70,F,CA,Chronic Obstructive Pulmonary Disease,General Hospital,2023-03-29,2023-04-02,5246.43,3387.55,Recovered
+P0289,34,M,CA,Flu,Mercy Medical Center,2023-03-12,2023-03-19,7457.59,5172.84,Improved
+P0290,68,F,IL,Flu,City Health Center,2023-07-25,2023-08-09,5578.15,2905.37,Recovered
+P0291,73,F,TX,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-11-12,2023-11-24,1868.25,1097.94,Recovered
+P0292,67,F,TX,Flu,Regional Medical Center,2024-11-11,2024-11-14,1197.91,709.79,Recovered
+P0293,28,M,NY,Diabetes,County Hospital,2024-07-01,2024-07-09,1152.71,910.41,Recovered
+P0294,85,M,TX,Asthma,General Hospital,2023-10-09,2023-10-13,9697.16,6112.91,Recovered
+P0295,5,F,IL,Asthma,City Health Center,2024-05-01,2024-05-09,2598.0,2018.88,Improved
+P0296,36,F,NY,Chronic Obstructive Pulmonary Disease,County Hospital,2024-12-29,2025-01-06,7829.61,4947.72,Recovered
+P0297,75,M,TX,Hypertension,City Health Center,2023-04-15,2023-04-16,1336.38,1045.22,Recovered
+P0298,13,F,FL,Asthma,Regional Medical Center,2023-09-09,2023-09-23,7392.6,5566.33,Recovered
+P0299,25,F,CA,Diabetes,City Health Center,2023-06-26,2023-07-08,1793.73,1009.58,Improved
+P0300,35,M,NY,Hypertension,City Health Center,2024-07-30,2024-08-11,8526.43,7319.5,Recovered
+P0301,6,M,TX,Heart Disease,Mercy Medical Center,2024-09-15,2024-09-27,16121.39,14147.73,Recovered
+P0302,15,M,CA,Hypertension,County Hospital,2023-02-25,2023-02-26,3457.95,1852.77,Recovered
+P0303,42,M,CA,Asthma,City Health Center,2024-06-23,2024-07-02,8597.37,5949.2,Recovered
+P0304,62,F,IL,Heart Disease,Mercy Medical Center,2023-05-14,2023-05-26,54029.83,33986.96,Recovered
+P0305,89,F,IL,Heart Disease,Mercy Medical Center,2023-03-27,2023-04-01,2539.58,1954.23,Recovered
+P0306,71,F,FL,Diabetes,Regional Medical Center,2023-12-23,2023-12-26,2468.9,1556.0,Recovered
+P0307,89,F,IL,Hypertension,City Health Center,2023-11-23,2023-12-07,12205.81,9631.96,Recovered
+P0308,90,M,TX,Heart Disease,County Hospital,2023-06-02,2023-06-05,817.08,472.74,Improved
+P0309,32,M,TX,Asthma,County Hospital,2023-07-12,2023-07-21,4418.21,2814.06,Recovered
+P0310,22,F,NY,Hypertension,Mercy Medical Center,2023-10-19,2023-11-01,2495.91,1296.34,Recovered
+P0311,18,M,FL,Diabetes,County Hospital,2024-08-06,2024-08-19,3314.95,2740.43,Recovered
+P0312,7,M,IL,Flu,County Hospital,2023-11-29,2023-12-03,7468.9,5110.22,Recovered
+P0313,71,M,FL,Diabetes,Regional Medical Center,2024-03-04,2024-03-17,10449.05,6842.7,Recovered
+P0314,13,M,IL,Heart Disease,Regional Medical Center,2024-01-26,2024-02-06,1471.15,965.66,Recovered
+P0315,39,M,CA,Diabetes,General Hospital,2024-03-11,2024-03-12,8662.06,4555.07,Improved
+P0316,36,F,FL,Heart Disease,Regional Medical Center,2024-03-30,2024-04-10,25119.63,20581.2,Recovered
+P0317,4,M,NY,Diabetes,General Hospital,2024-11-20,2024-11-27,4264.98,3581.98,Improved
+P0318,38,M,TX,Hypertension,General Hospital,2024-01-19,2024-01-31,9782.62,8504.41,Recovered
+P0319,27,F,CA,Diabetes,Mercy Medical Center,2023-04-06,2023-04-19,3838.0,2638.07,Recovered
+P0320,65,F,FL,Diabetes,Regional Medical Center,2024-12-13,2024-12-17,48504.3,26654.41,Recovered
+P0321,81,F,FL,Flu,County Hospital,2023-03-25,2023-03-31,2463.3,1978.97,Recovered
+P0322,10,F,TX,Flu,City Health Center,2023-05-27,2023-06-04,6388.73,5516.36,Improved
+P0323,5,F,TX,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-08-04,2023-08-06,5099.66,3487.17,Recovered
+P0324,59,F,IL,Asthma,General Hospital,2023-10-04,2023-10-17,2054.28,1078.86,Recovered
+P0325,36,F,TX,Diabetes,Mercy Medical Center,2024-12-07,2024-12-13,6213.12,4001.54,Recovered
+P0326,54,F,CA,Diabetes,City Health Center,2024-09-18,2024-09-23,3922.87,2744.74,Recovered
+P0327,10,F,NY,Asthma,County Hospital,2023-06-25,2023-07-01,5136.4,3156.62,Recovered
+P0328,56,M,IL,Flu,Regional Medical Center,2023-05-05,2023-05-10,7859.19,5373.22,Deceased
+P0329,62,F,NY,Hypertension,County Hospital,2023-06-25,2023-07-07,3005.66,1998.32,Deceased
+P0330,47,M,NY,Asthma,City Health Center,2024-08-19,2024-08-27,16097.81,11053.36,Improved
+P0331,89,M,IL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-11-06,2024-11-09,2580.48,1902.79,Recovered
+P0332,79,M,IL,Chronic Obstructive Pulmonary Disease,General Hospital,2023-01-24,2023-02-08,4211.33,2724.79,Recovered
+P0333,0,M,NY,Heart Disease,City Health Center,2024-04-08,2024-04-16,2917.03,1583.08,Recovered
+P0334,26,F,CA,Hypertension,County Hospital,2024-10-18,2024-10-24,11338.19,7455.95,Recovered
+P0335,18,M,CA,Flu,General Hospital,2023-03-14,2023-03-19,5986.85,3002.86,Recovered
+P0336,62,M,CA,Hypertension,Mercy Medical Center,2023-05-27,2023-05-29,4042.05,3345.32,Recovered
+P0337,80,M,CA,Asthma,Mercy Medical Center,2023-02-12,2023-02-16,5011.87,2754.89,Recovered
+P0338,24,M,TX,Flu,General Hospital,2023-07-29,2023-07-31,546.78,422.98,Recovered
+P0339,58,F,IL,Flu,County Hospital,2024-01-31,2024-02-06,15202.49,8897.48,Recovered
+P0340,66,F,IL,Flu,General Hospital,2023-08-29,2023-08-31,2439.61,2121.01,Recovered
+P0341,4,M,TX,Hypertension,County Hospital,2023-09-20,2023-09-21,2857.57,1552.23,Recovered
+P0342,22,F,IL,Hypertension,General Hospital,2023-06-26,2023-07-03,23369.83,20466.44,Improved
+P0343,60,F,TX,Heart Disease,Mercy Medical Center,2023-01-25,2023-02-06,9637.89,6270.25,Recovered
+P0344,35,M,IL,Hypertension,Regional Medical Center,2023-08-05,2023-08-18,5297.13,3708.96,Improved
+P0345,42,F,NY,Heart Disease,Regional Medical Center,2023-08-02,2023-08-10,8599.42,5451.97,Recovered
+P0346,4,M,TX,Hypertension,County Hospital,2024-11-30,2024-12-09,25022.1,14772.86,Recovered
+P0347,80,M,IL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-02-20,2023-02-26,2968.58,2558.46,Improved
+P0348,30,F,NY,Diabetes,Mercy Medical Center,2024-01-26,2024-02-08,2632.55,1665.63,Recovered
+P0349,51,F,TX,Hypertension,Regional Medical Center,2024-09-12,2024-09-19,3486.36,1887.33,Recovered
+P0350,12,M,NY,Hypertension,County Hospital,2023-04-03,2023-04-17,5978.54,4637.78,Recovered
+P0351,18,M,FL,Diabetes,City Health Center,2024-01-22,2024-02-04,1826.14,1170.31,Deceased
+P0352,52,F,CA,Heart Disease,City Health Center,2023-11-21,2023-12-01,3114.27,1963.69,Recovered
+P0353,8,M,NY,Hypertension,City Health Center,2024-07-28,2024-08-03,6277.07,3280.33,Improved
+P0354,19,F,FL,Hypertension,County Hospital,2024-01-28,2024-02-07,44238.54,33973.81,Recovered
+P0355,46,M,NY,Flu,County Hospital,2024-10-14,2024-10-28,2185.46,1156.9,Recovered
+P0356,78,M,NY,Heart Disease,City Health Center,2024-02-16,2024-02-17,18622.0,14540.12,Recovered
+P0357,44,M,FL,Heart Disease,General Hospital,2023-11-30,2023-12-06,7064.02,5061.32,Recovered
+P0358,3,M,CA,Asthma,General Hospital,2024-03-21,2024-03-27,3068.99,1674.4,Recovered
+P0359,64,F,FL,Flu,Regional Medical Center,2024-04-12,2024-04-19,6982.36,4342.1,Recovered
+P0360,79,M,TX,Hypertension,Regional Medical Center,2024-05-16,2024-05-22,5321.21,4367.39,Recovered
+P0361,58,M,FL,Asthma,County Hospital,2023-10-22,2023-10-25,2108.15,1885.29,Improved
+P0362,70,M,IL,Chronic Obstructive Pulmonary Disease,City Health Center,2023-02-27,2023-03-02,12851.5,9203.89,Recovered
+P0363,68,F,NY,Diabetes,Regional Medical Center,2023-04-19,2023-04-23,5744.58,3174.1,Recovered
+P0364,41,F,TX,Flu,City Health Center,2023-01-09,2023-01-18,6320.68,3565.0,Recovered
+P0365,61,M,FL,Asthma,Mercy Medical Center,2024-11-30,2024-12-12,6135.91,3395.9,Recovered
+P0366,23,F,NY,Diabetes,County Hospital,2024-03-04,2024-03-11,15874.44,9251.09,Recovered
+P0367,35,F,IL,Heart Disease,Mercy Medical Center,2024-09-03,2024-09-12,4846.6,3959.96,Recovered
+P0368,88,M,FL,Flu,County Hospital,2023-07-09,2023-07-19,10356.53,6730.93,Recovered
+P0369,81,M,FL,Diabetes,Regional Medical Center,2024-12-26,2025-01-06,6746.4,3623.78,Improved
+P0370,70,M,NY,Heart Disease,County Hospital,2023-03-14,2023-03-29,1934.88,1520.41,Deceased
+P0371,89,F,CA,Flu,City Health Center,2023-10-18,2023-10-21,11846.56,10524.04,Recovered
+P0372,71,M,TX,Heart Disease,Mercy Medical Center,2023-01-03,2023-01-09,2996.32,1647.67,Recovered
+P0373,50,M,FL,Diabetes,County Hospital,2024-06-29,2024-07-12,8274.69,6487.58,Recovered
+P0374,22,M,NY,Asthma,General Hospital,2023-08-19,2023-09-03,2980.33,2543.17,Recovered
+P0375,81,F,NY,Hypertension,General Hospital,2024-02-24,2024-03-02,7880.83,5194.91,Recovered
+P0376,27,M,CA,Flu,Regional Medical Center,2024-09-08,2024-09-23,12786.6,7765.98,Recovered
+P0377,66,F,FL,Asthma,Mercy Medical Center,2023-05-13,2023-05-22,7809.11,4855.78,Recovered
+P0378,42,M,FL,Asthma,General Hospital,2023-09-03,2023-09-12,1004.85,650.7,Recovered
+P0379,25,F,NY,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-08-18,2023-08-26,3320.36,2518.26,Recovered
+P0380,56,M,IL,Heart Disease,General Hospital,2024-05-01,2024-05-12,1477.13,917.43,Recovered
+P0381,5,M,FL,Asthma,Regional Medical Center,2023-02-23,2023-03-08,756.25,430.13,Recovered
+P0382,69,F,TX,Asthma,City Health Center,2024-09-17,2024-09-29,7514.47,6587.92,Deceased
+P0383,40,M,IL,Diabetes,General Hospital,2023-06-27,2023-07-01,2480.48,1462.37,Recovered
+P0384,61,M,NY,Diabetes,Mercy Medical Center,2024-12-17,2024-12-18,23339.13,12986.26,Recovered
+P0385,69,M,CA,Heart Disease,City Health Center,2024-12-30,2025-01-09,15592.55,9014.09,Recovered
+P0386,85,M,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2024-07-26,2024-08-06,4653.2,3711.35,Improved
+P0387,49,F,NY,Flu,Regional Medical Center,2024-02-01,2024-02-05,1307.54,979.84,Recovered
+P0388,11,M,NY,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-10-29,2024-11-01,1769.57,1058.93,Improved
+P0389,87,M,IL,Diabetes,County Hospital,2023-12-16,2023-12-23,15018.48,12324.1,Recovered
+P0390,41,F,NY,Diabetes,Regional Medical Center,2023-06-08,2023-06-20,4405.4,3144.89,Recovered
+P0391,76,M,NY,Hypertension,County Hospital,2023-12-07,2023-12-11,2464.09,1530.04,Recovered
+P0392,85,F,TX,Heart Disease,County Hospital,2024-06-23,2024-06-25,1680.34,1379.19,Improved
+P0393,8,M,NY,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-12-21,2024-01-05,6306.36,3418.27,Recovered
+P0394,77,M,FL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-08-04,2023-08-13,18904.34,13279.84,Improved
+P0395,29,M,IL,Hypertension,Mercy Medical Center,2023-12-27,2023-12-30,15172.71,13163.9,Recovered
+P0396,53,F,CA,Asthma,County Hospital,2024-03-30,2024-04-05,15731.17,11573.55,Deceased
+P0397,56,M,TX,Asthma,City Health Center,2024-04-24,2024-04-29,4608.74,2801.02,Recovered
+P0398,5,F,IL,Diabetes,Regional Medical Center,2023-11-20,2023-12-04,2023.38,1117.38,Improved
+P0399,34,M,NY,Asthma,Mercy Medical Center,2023-10-28,2023-10-31,20818.05,10673.82,Recovered
+P0400,39,F,FL,Flu,Mercy Medical Center,2024-05-29,2024-06-02,3616.12,3192.52,Recovered
+P0401,66,F,TX,Diabetes,General Hospital,2023-01-22,2023-02-02,3815.09,2419.86,Recovered
+P0402,17,F,FL,Heart Disease,City Health Center,2024-07-03,2024-07-10,4772.25,3495.64,Recovered
+P0403,18,F,NY,Diabetes,County Hospital,2023-07-06,2023-07-08,3782.66,2732.84,Recovered
+P0404,71,F,IL,Diabetes,City Health Center,2023-05-13,2023-05-28,7509.27,6408.07,Recovered
+P0405,78,M,CA,Asthma,Regional Medical Center,2023-05-09,2023-05-14,26963.25,19960.4,Recovered
+P0406,58,M,IL,Diabetes,Mercy Medical Center,2023-03-31,2023-04-05,3723.98,2646.92,Improved
+P0407,3,F,NY,Heart Disease,City Health Center,2023-08-10,2023-08-17,29180.25,18215.94,Improved
+P0408,72,F,CA,Flu,Regional Medical Center,2023-10-29,2023-11-01,2935.67,1977.02,Improved
+P0409,25,M,NY,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-11-21,2023-12-06,2228.0,1549.03,Recovered
+P0410,30,F,CA,Asthma,County Hospital,2023-05-31,2023-06-13,5228.65,3393.65,Recovered
+P0411,2,M,NY,Flu,General Hospital,2023-04-19,2023-05-04,7839.85,3996.07,Improved
+P0412,64,M,TX,Hypertension,City Health Center,2023-11-25,2023-12-07,1615.58,1123.49,Improved
+P0413,64,M,TX,Hypertension,Mercy Medical Center,2024-05-23,2024-05-31,4973.14,3352.27,Recovered
+P0414,2,F,FL,Heart Disease,Regional Medical Center,2024-04-25,2024-05-06,7470.38,4279.71,Recovered
+P0415,63,F,TX,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-11-22,2024-12-01,9845.0,6283.37,Recovered
+P0416,7,F,TX,Flu,Regional Medical Center,2024-01-08,2024-01-18,2993.35,1740.53,Recovered
+P0417,1,M,FL,Diabetes,Mercy Medical Center,2023-05-19,2023-05-25,6191.99,3907.95,Recovered
+P0418,39,M,NY,Flu,City Health Center,2023-07-16,2023-07-23,1807.79,1591.7,Recovered
+P0419,60,F,FL,Hypertension,County Hospital,2023-06-24,2023-07-01,23902.79,15118.25,Recovered
+P0420,22,M,IL,Asthma,City Health Center,2024-11-06,2024-11-11,6908.59,4759.98,Improved
+P0421,55,M,FL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-01-23,2024-02-05,8568.17,6038.07,Recovered
+P0422,39,M,CA,Chronic Obstructive Pulmonary Disease,City Health Center,2023-11-29,2023-12-02,4498.61,2322.78,Recovered
+P0423,35,F,NY,Flu,Mercy Medical Center,2023-01-28,2023-02-05,6165.38,3773.8,Recovered
+P0424,78,M,NY,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-06-17,2024-06-23,3436.01,1770.34,Recovered
+P0425,47,M,TX,Flu,Regional Medical Center,2023-10-04,2023-10-19,2881.61,1893.24,Improved
+P0426,63,F,FL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-04-23,2024-05-05,4284.51,2255.7,Recovered
+P0427,44,M,IL,Flu,County Hospital,2023-10-01,2023-10-03,2944.18,2038.79,Recovered
+P0428,29,F,FL,Chronic Obstructive Pulmonary Disease,City Health Center,2024-06-04,2024-06-17,12274.32,9556.34,Recovered
+P0429,86,F,CA,Flu,Mercy Medical Center,2023-01-07,2023-01-21,3446.94,2332.99,Improved
+P0430,40,F,TX,Diabetes,General Hospital,2023-05-13,2023-05-27,11522.97,6236.08,Recovered
+P0431,75,M,CA,Heart Disease,City Health Center,2024-11-27,2024-12-12,17862.62,14441.93,Deceased
+P0432,49,M,NY,Diabetes,Regional Medical Center,2024-05-07,2024-05-15,8467.48,5926.1,Deceased
+P0433,56,F,CA,Chronic Obstructive Pulmonary Disease,County Hospital,2023-05-16,2023-05-28,1391.12,1206.15,Recovered
+P0434,35,F,TX,Hypertension,Mercy Medical Center,2024-10-21,2024-10-26,3060.24,2497.93,Recovered
+P0435,45,F,IL,Hypertension,County Hospital,2024-01-01,2024-01-09,3861.4,2959.89,Improved
+P0436,29,M,CA,Flu,Mercy Medical Center,2023-01-09,2023-01-12,3695.95,2974.0,Recovered
+P0437,83,F,NY,Hypertension,Regional Medical Center,2023-07-09,2023-07-15,1831.19,1403.63,Recovered
+P0438,64,F,CA,Heart Disease,Mercy Medical Center,2024-12-31,2025-01-04,4330.93,3086.03,Recovered
+P0439,11,M,CA,Diabetes,Regional Medical Center,2024-10-29,2024-10-31,2043.68,1463.98,Recovered
+P0440,82,M,IL,Flu,Mercy Medical Center,2023-08-28,2023-09-03,15847.75,13530.58,Recovered
+P0441,31,F,TX,Chronic Obstructive Pulmonary Disease,City Health Center,2023-02-28,2023-03-14,2143.08,1634.58,Recovered
+P0442,69,M,CA,Diabetes,General Hospital,2023-06-10,2023-06-14,3152.79,1639.89,Recovered
+P0443,20,F,IL,Heart Disease,General Hospital,2023-10-09,2023-10-21,6132.77,5254.62,Recovered
+P0444,6,F,TX,Diabetes,Mercy Medical Center,2023-09-23,2023-10-08,6555.8,3477.51,Recovered
+P0445,66,M,FL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-11-11,2024-11-26,3201.53,2007.26,Deceased
+P0446,86,M,TX,Diabetes,Regional Medical Center,2024-03-06,2024-03-17,2479.26,1303.4,Recovered
+P0447,9,F,CA,Asthma,City Health Center,2024-04-18,2024-04-25,24148.82,18284.86,Recovered
+P0448,23,M,NY,Flu,Mercy Medical Center,2024-11-14,2024-11-24,2934.41,1827.85,Improved
+P0449,46,M,FL,Asthma,City Health Center,2024-04-03,2024-04-17,3267.47,2021.86,Recovered
+P0450,18,M,NY,Asthma,County Hospital,2023-04-29,2023-05-11,1999.33,1131.33,Recovered
+P0451,76,M,IL,Asthma,County Hospital,2024-02-14,2024-02-26,9078.29,7080.12,Recovered
+P0452,78,F,NY,Asthma,Regional Medical Center,2024-10-09,2024-10-14,3159.88,1853.58,Recovered
+P0453,5,F,TX,Flu,Regional Medical Center,2024-10-15,2024-10-26,10518.95,9340.41,Recovered
+P0454,17,F,FL,Diabetes,Mercy Medical Center,2023-04-06,2023-04-20,1676.46,929.23,Recovered
+P0455,59,M,FL,Chronic Obstructive Pulmonary Disease,General Hospital,2024-11-14,2024-11-25,6179.23,4446.85,Recovered
+P0456,36,M,FL,Chronic Obstructive Pulmonary Disease,General Hospital,2024-10-04,2024-10-11,29614.62,19624.37,Recovered
+P0457,4,F,IL,Diabetes,Regional Medical Center,2023-06-20,2023-06-29,4439.66,3920.35,Recovered
+P0458,87,M,TX,Flu,Mercy Medical Center,2024-07-18,2024-07-28,1984.62,1626.07,Recovered
+P0459,5,F,TX,Flu,Regional Medical Center,2024-07-21,2024-07-28,23478.34,15273.16,Deceased
+P0460,63,M,NY,Heart Disease,County Hospital,2023-08-04,2023-08-16,1987.58,1507.77,Recovered
+P0461,60,F,IL,Diabetes,County Hospital,2023-03-02,2023-03-05,3649.1,2048.15,Recovered
+P0462,72,F,TX,Diabetes,General Hospital,2024-09-02,2024-09-12,8277.58,6325.98,Recovered
+P0463,41,F,CA,Chronic Obstructive Pulmonary Disease,General Hospital,2023-01-30,2023-02-13,14516.93,7774.2,Recovered
+P0464,63,F,TX,Flu,Regional Medical Center,2024-02-11,2024-02-23,5702.16,3735.35,Improved
+P0465,12,F,FL,Flu,County Hospital,2023-10-13,2023-10-24,4718.66,3808.87,Recovered
+P0466,7,F,TX,Asthma,City Health Center,2023-08-01,2023-08-08,15638.08,8415.05,Recovered
+P0467,80,F,IL,Asthma,City Health Center,2023-10-11,2023-10-22,1975.39,1619.66,Recovered
+P0468,60,M,IL,Flu,Mercy Medical Center,2024-04-02,2024-04-03,2074.15,1859.7,Recovered
+P0469,80,F,NY,Asthma,County Hospital,2023-05-27,2023-06-06,2859.81,1832.45,Recovered
+P0470,55,F,NY,Diabetes,Mercy Medical Center,2024-08-20,2024-08-23,3184.33,1789.44,Recovered
+P0471,26,M,FL,Diabetes,Regional Medical Center,2024-05-19,2024-05-24,4609.46,3155.94,Recovered
+P0472,81,M,CA,Asthma,City Health Center,2023-10-28,2023-10-30,6047.93,4195.69,Recovered
+P0473,21,M,CA,Asthma,County Hospital,2024-06-01,2024-06-10,5196.88,3347.97,Recovered
+P0474,90,M,CA,Diabetes,County Hospital,2024-04-01,2024-04-04,34592.14,29216.44,Recovered
+P0475,48,M,TX,Flu,County Hospital,2024-06-07,2024-06-16,3814.1,3193.29,Recovered
+P0476,34,M,FL,Flu,Regional Medical Center,2024-09-11,2024-09-20,3964.93,3559.75,Improved
+P0477,80,F,TX,Flu,Regional Medical Center,2023-06-08,2023-06-13,1833.11,1241.17,Recovered
+P0478,10,F,TX,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-10-10,2024-10-23,8613.52,5475.02,Recovered
+P0479,63,F,TX,Chronic Obstructive Pulmonary Disease,County Hospital,2024-03-07,2024-03-11,8192.64,6573.63,Deceased
+P0480,40,F,CA,Heart Disease,General Hospital,2024-04-14,2024-04-18,2016.83,1145.7,Improved
+P0481,56,M,FL,Hypertension,Regional Medical Center,2023-01-13,2023-01-25,13052.47,6786.71,Improved
+P0482,80,M,NY,Flu,General Hospital,2023-05-07,2023-05-19,5216.31,3102.75,Recovered
+P0483,76,M,FL,Hypertension,Mercy Medical Center,2023-07-19,2023-07-20,10423.82,8804.84,Recovered
+P0484,89,M,CA,Diabetes,Regional Medical Center,2023-12-24,2023-12-25,11460.34,9874.91,Recovered
+P0485,18,F,IL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-10-22,2023-11-01,16085.51,12954.72,Recovered
+P0486,31,M,IL,Hypertension,Regional Medical Center,2024-09-09,2024-09-20,6948.47,5694.88,Improved
+P0487,80,F,FL,Hypertension,Mercy Medical Center,2024-04-27,2024-04-28,4054.35,2113.77,Recovered
+P0488,12,F,TX,Diabetes,General Hospital,2024-06-20,2024-07-01,3211.03,2396.06,Recovered
+P0489,82,M,NY,Chronic Obstructive Pulmonary Disease,County Hospital,2023-08-24,2023-09-02,13367.04,7227.11,Recovered
+P0490,78,M,IL,Flu,County Hospital,2023-06-15,2023-06-28,930.43,678.79,Improved
+P0491,81,M,FL,Heart Disease,General Hospital,2024-02-01,2024-02-09,6249.8,4470.31,Recovered
+P0492,16,F,CA,Asthma,Mercy Medical Center,2023-04-08,2023-04-16,1622.92,814.58,Recovered
+P0493,60,M,NY,Diabetes,County Hospital,2024-11-16,2024-11-20,5646.32,4136.83,Recovered
+P0494,41,M,FL,Hypertension,General Hospital,2024-04-24,2024-05-03,1588.84,1274.17,Improved
+P0495,10,M,CA,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-09-12,2024-09-20,2726.63,1659.14,Recovered
+P0496,32,F,IL,Flu,General Hospital,2024-06-18,2024-07-01,1433.68,1239.34,Recovered
+P0497,25,M,IL,Flu,General Hospital,2024-09-05,2024-09-19,1908.35,1231.83,Recovered
+P0498,24,F,TX,Flu,County Hospital,2024-02-06,2024-02-12,1945.05,1564.72,Recovered
+P0499,26,M,NY,Heart Disease,Regional Medical Center,2024-12-29,2025-01-01,12856.33,8896.99,Recovered
+P0500,64,F,TX,Hypertension,Mercy Medical Center,2024-01-04,2024-01-08,46963.53,27181.63,Deceased
+P0501,27,M,CA,Flu,City Health Center,2023-06-28,2023-07-12,3493.39,2600.62,Recovered
+P0502,78,M,NY,Heart Disease,Regional Medical Center,2024-04-27,2024-05-02,6414.84,3900.56,Improved
+P0503,74,F,TX,Heart Disease,Regional Medical Center,2023-09-07,2023-09-13,14794.57,8096.54,Recovered
+P0504,41,M,CA,Asthma,Regional Medical Center,2024-09-24,2024-10-03,2423.69,1215.06,Recovered
+P0505,80,F,IL,Hypertension,Mercy Medical Center,2024-02-11,2024-02-24,9133.56,6824.16,Recovered
+P0506,45,F,TX,Heart Disease,Mercy Medical Center,2023-05-31,2023-06-07,6530.1,4389.4,Recovered
+P0507,74,F,CA,Chronic Obstructive Pulmonary Disease,General Hospital,2023-02-09,2023-02-13,4522.88,3132.3,Recovered
+P0508,65,F,IL,Diabetes,Regional Medical Center,2023-12-26,2024-01-08,8749.19,6121.87,Recovered
+P0509,16,M,NY,Chronic Obstructive Pulmonary Disease,City Health Center,2024-07-25,2024-07-26,2479.03,1268.24,Recovered
+P0510,89,F,NY,Asthma,General Hospital,2024-04-21,2024-04-28,6455.29,3575.47,Recovered
+P0511,44,F,CA,Flu,Regional Medical Center,2023-08-06,2023-08-16,426.15,376.51,Improved
+P0512,6,M,TX,Diabetes,City Health Center,2024-07-01,2024-07-05,6321.78,5309.21,Recovered
+P0513,75,F,FL,Chronic Obstructive Pulmonary Disease,County Hospital,2024-06-20,2024-06-28,10130.78,9099.24,Recovered
+P0514,22,M,NY,Diabetes,Mercy Medical Center,2023-05-07,2023-05-18,7067.4,3900.84,Recovered
+P0515,90,M,NY,Heart Disease,City Health Center,2024-09-03,2024-09-16,8663.7,6443.01,Improved
+P0516,30,M,TX,Flu,General Hospital,2024-10-15,2024-10-16,8715.46,6640.07,Improved
+P0517,32,F,IL,Flu,General Hospital,2024-04-05,2024-04-10,9135.83,6674.5,Recovered
+P0518,14,F,NY,Asthma,Regional Medical Center,2024-10-18,2024-10-31,10150.48,6212.52,Recovered
+P0519,56,M,TX,Hypertension,City Health Center,2023-06-11,2023-06-26,9334.89,6632.72,Recovered
+P0520,15,M,NY,Heart Disease,Regional Medical Center,2023-01-03,2023-01-18,2472.7,1547.01,Recovered
+P0521,44,F,TX,Flu,Mercy Medical Center,2023-11-02,2023-11-08,13055.16,11104.21,Recovered
+P0522,34,M,CA,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-04-14,2023-04-17,3110.8,2642.61,Recovered
+P0523,7,M,IL,Flu,Mercy Medical Center,2024-05-14,2024-05-28,5560.48,2906.24,Recovered
+P0524,76,M,TX,Diabetes,County Hospital,2023-11-30,2023-12-04,4404.93,3892.42,Recovered
+P0525,46,M,CA,Hypertension,Mercy Medical Center,2023-02-07,2023-02-11,5411.04,4233.61,Recovered
+P0526,86,M,TX,Heart Disease,City Health Center,2024-06-07,2024-06-21,5063.87,2588.86,Recovered
+P0527,59,M,IL,Hypertension,County Hospital,2023-10-31,2023-11-10,14513.82,10535.79,Recovered
+P0528,37,M,CA,Heart Disease,City Health Center,2023-03-02,2023-03-03,21733.11,19198.22,Recovered
+P0529,36,M,IL,Heart Disease,City Health Center,2024-08-11,2024-08-23,2983.4,2092.88,Recovered
+P0530,89,M,TX,Diabetes,General Hospital,2024-06-03,2024-06-10,5308.97,4064.54,Recovered
+P0531,4,F,FL,Chronic Obstructive Pulmonary Disease,General Hospital,2024-06-05,2024-06-11,6938.05,5867.9,Recovered
+P0532,54,M,TX,Hypertension,Regional Medical Center,2023-07-04,2023-07-12,5514.89,3050.16,Recovered
+P0533,89,M,FL,Flu,County Hospital,2024-06-15,2024-06-18,8808.36,6899.76,Improved
+P0534,42,M,TX,Diabetes,County Hospital,2024-03-12,2024-03-26,2094.31,1189.81,Recovered
+P0535,44,M,CA,Diabetes,Mercy Medical Center,2024-12-08,2024-12-10,2364.65,2085.62,Recovered
+P0536,28,F,FL,Heart Disease,Mercy Medical Center,2023-09-14,2023-09-25,13643.43,8753.96,Recovered
+P0537,69,M,TX,Flu,General Hospital,2024-03-20,2024-04-03,4038.89,3381.75,Recovered
+P0538,18,F,IL,Chronic Obstructive Pulmonary Disease,General Hospital,2024-12-01,2024-12-07,2807.47,2463.56,Improved
+P0539,82,M,TX,Hypertension,County Hospital,2023-05-12,2023-05-27,5567.33,4652.24,Improved
+P0540,43,F,TX,Hypertension,Regional Medical Center,2024-01-29,2024-02-05,5697.86,3142.56,Improved
+P0541,88,M,FL,Diabetes,Regional Medical Center,2024-03-23,2024-04-03,7011.23,3925.75,Recovered
+P0542,38,M,IL,Hypertension,Regional Medical Center,2024-11-15,2024-11-29,6397.31,5207.67,Recovered
+P0543,69,M,FL,Hypertension,County Hospital,2023-04-23,2023-04-25,4099.58,2806.73,Recovered
+P0544,54,F,IL,Asthma,County Hospital,2023-06-28,2023-07-05,17147.4,11331.96,Recovered
+P0545,51,F,TX,Flu,City Health Center,2024-09-19,2024-09-24,5659.92,3976.3,Recovered
+P0546,53,M,TX,Heart Disease,County Hospital,2024-11-27,2024-12-09,4342.17,3639.14,Recovered
+P0547,5,M,TX,Hypertension,Regional Medical Center,2023-12-25,2024-01-06,5118.39,3039.64,Improved
+P0548,83,F,IL,Asthma,City Health Center,2024-04-29,2024-05-02,4022.78,3422.62,Recovered
+P0549,28,F,NY,Flu,Regional Medical Center,2023-08-18,2023-08-25,15433.32,11272.75,Recovered
+P0550,71,M,TX,Diabetes,County Hospital,2023-01-14,2023-01-29,1057.03,841.02,Recovered
+P0551,87,F,IL,Heart Disease,County Hospital,2023-12-13,2023-12-18,11211.97,9387.27,Recovered
+P0552,52,M,IL,Asthma,Regional Medical Center,2023-06-07,2023-06-22,11443.65,8410.81,Deceased
+P0553,80,M,TX,Flu,County Hospital,2023-12-04,2023-12-17,4028.77,2644.02,Recovered
+P0554,30,M,CA,Flu,County Hospital,2024-07-25,2024-08-09,6441.9,5238.15,Improved
+P0555,61,F,NY,Diabetes,General Hospital,2023-03-23,2023-03-30,3371.46,2171.99,Recovered
+P0556,74,M,NY,Hypertension,Regional Medical Center,2023-04-12,2023-04-15,2806.58,2358.92,Recovered
+P0557,76,F,TX,Diabetes,County Hospital,2024-06-09,2024-06-15,4382.24,2943.67,Recovered
+P0558,48,F,TX,Flu,City Health Center,2024-09-13,2024-09-22,5632.89,4105.29,Recovered
+P0559,18,M,NY,Heart Disease,County Hospital,2023-07-07,2023-07-10,8039.6,4283.5,Recovered
+P0560,82,M,FL,Heart Disease,City Health Center,2023-12-25,2023-12-28,18477.68,11549.55,Recovered
+P0561,23,F,CA,Heart Disease,Regional Medical Center,2023-09-02,2023-09-16,2079.37,1678.71,Recovered
+P0562,86,F,NY,Asthma,County Hospital,2023-12-31,2024-01-11,25324.21,20465.22,Recovered
+P0563,78,F,FL,Diabetes,General Hospital,2024-10-03,2024-10-08,19753.66,15176.66,Recovered
+P0564,5,F,FL,Asthma,Regional Medical Center,2024-03-08,2024-03-15,4133.2,2785.0,Recovered
+P0565,16,F,IL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-04-20,2023-04-27,4131.61,3062.6,Recovered
+P0566,45,F,TX,Diabetes,Regional Medical Center,2023-05-22,2023-05-27,9159.13,7246.69,Recovered
+P0567,43,F,FL,Asthma,Mercy Medical Center,2024-01-07,2024-01-15,21915.93,15588.87,Recovered
+P0568,70,M,IL,Diabetes,County Hospital,2024-09-12,2024-09-26,3307.91,2059.35,Recovered
+P0569,35,M,IL,Flu,City Health Center,2024-04-03,2024-04-17,33171.36,26544.18,Recovered
+P0570,67,F,FL,Heart Disease,City Health Center,2024-05-06,2024-05-18,4987.52,4097.46,Recovered
+P0571,84,F,NY,Asthma,City Health Center,2023-01-03,2023-01-15,5956.7,3335.4,Recovered
+P0572,4,M,NY,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-06-21,2023-07-03,5331.51,4411.47,Recovered
+P0573,73,F,NY,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-08-05,2024-08-19,3573.7,2286.88,Recovered
+P0574,22,M,TX,Hypertension,City Health Center,2023-06-27,2023-06-29,3189.65,2647.14,Recovered
+P0575,26,M,TX,Heart Disease,General Hospital,2023-07-20,2023-08-01,6900.77,5287.32,Improved
+P0576,32,M,FL,Diabetes,Regional Medical Center,2024-07-31,2024-08-12,3042.65,2301.0,Recovered
+P0577,46,M,CA,Diabetes,City Health Center,2023-01-10,2023-01-12,15393.13,10219.44,Recovered
+P0578,72,F,FL,Flu,Regional Medical Center,2024-07-24,2024-07-31,3655.47,3242.48,Improved
+P0579,2,F,FL,Heart Disease,City Health Center,2024-01-15,2024-01-28,4577.16,4041.26,Recovered
+P0580,11,M,IL,Heart Disease,County Hospital,2024-05-28,2024-06-12,9597.71,6754.41,Recovered
+P0581,59,F,TX,Heart Disease,City Health Center,2023-12-03,2023-12-15,13521.22,10800.13,Recovered
+P0582,77,M,IL,Chronic Obstructive Pulmonary Disease,General Hospital,2024-04-09,2024-04-17,3180.81,2389.17,Recovered
+P0583,64,F,FL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-09-11,2023-09-23,20167.43,14325.91,Recovered
+P0584,28,M,TX,Asthma,General Hospital,2023-07-29,2023-08-01,3297.07,2962.2,Improved
+P0585,19,M,CA,Heart Disease,County Hospital,2023-05-09,2023-05-20,1838.44,1618.81,Recovered
+P0586,90,F,FL,Diabetes,Regional Medical Center,2023-06-11,2023-06-22,4523.47,3355.48,Recovered
+P0587,81,M,TX,Flu,General Hospital,2023-08-24,2023-09-02,11479.64,9968.33,Improved
+P0588,25,F,IL,Heart Disease,General Hospital,2024-12-30,2025-01-11,2296.95,1235.2,Recovered
+P0589,26,F,TX,Diabetes,General Hospital,2024-04-03,2024-04-10,12002.55,8701.45,Recovered
+P0590,54,M,FL,Hypertension,General Hospital,2024-10-26,2024-11-01,6181.34,5262.09,Recovered
+P0591,0,F,CA,Diabetes,City Health Center,2023-03-11,2023-03-14,16128.19,12711.58,Improved
+P0592,15,F,FL,Heart Disease,Regional Medical Center,2023-12-30,2024-01-14,7584.04,6170.56,Recovered
+P0593,11,M,IL,Heart Disease,Regional Medical Center,2024-02-26,2024-02-27,21715.74,16681.59,Recovered
+P0594,80,M,TX,Hypertension,Regional Medical Center,2024-01-28,2024-02-09,3490.44,2247.62,Recovered
+P0595,64,F,CA,Chronic Obstructive Pulmonary Disease,General Hospital,2024-08-21,2024-09-01,11201.21,7335.43,Recovered
+P0596,59,M,IL,Heart Disease,County Hospital,2023-10-01,2023-10-10,3607.3,2272.17,Recovered
+P0597,36,F,FL,Diabetes,City Health Center,2023-01-04,2023-01-09,9043.06,5728.41,Recovered
+P0598,69,M,NY,Diabetes,Mercy Medical Center,2024-10-27,2024-11-07,914.28,546.95,Recovered
+P0599,61,M,NY,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-07-27,2023-08-10,2374.29,1841.77,Recovered
+P0600,80,F,NY,Flu,General Hospital,2024-07-13,2024-07-23,3639.28,2505.51,Recovered
+P0601,77,F,NY,Heart Disease,County Hospital,2023-10-10,2023-10-20,6553.32,3330.3,Improved
+P0602,56,M,IL,Diabetes,Mercy Medical Center,2023-11-08,2023-11-16,7644.42,5374.0,Recovered
+P0603,12,F,TX,Chronic Obstructive Pulmonary Disease,General Hospital,2023-06-11,2023-06-17,9350.87,6007.83,Recovered
+P0604,56,F,CA,Asthma,General Hospital,2023-12-22,2023-12-25,12127.91,10808.89,Recovered
+P0605,63,F,CA,Hypertension,County Hospital,2023-03-30,2023-04-08,11186.99,9646.9,Recovered
+P0606,5,M,CA,Flu,City Health Center,2024-06-29,2024-06-30,2036.86,1226.42,Improved
+P0607,17,M,FL,Flu,County Hospital,2023-05-31,2023-06-10,5584.27,2981.62,Improved
+P0608,0,F,TX,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-04-19,2024-04-24,2150.64,1895.85,Recovered
+P0609,85,M,CA,Chronic Obstructive Pulmonary Disease,General Hospital,2024-09-14,2024-09-21,17689.76,9419.99,Improved
+P0610,7,M,NY,Flu,County Hospital,2024-11-04,2024-11-17,6612.15,3789.64,Deceased
+P0611,61,M,FL,Diabetes,City Health Center,2023-05-31,2023-06-05,1575.52,1012.65,Recovered
+P0612,28,M,FL,Asthma,General Hospital,2024-03-07,2024-03-19,747.53,539.18,Recovered
+P0613,40,M,FL,Hypertension,Mercy Medical Center,2024-11-16,2024-11-22,1999.53,1209.81,Recovered
+P0614,75,F,NY,Heart Disease,County Hospital,2023-10-01,2023-10-13,31123.85,15955.76,Recovered
+P0615,87,M,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-10-20,2023-11-02,8958.06,7842.3,Recovered
+P0616,16,F,FL,Flu,County Hospital,2024-07-02,2024-07-14,6797.14,4650.69,Recovered
+P0617,58,M,FL,Diabetes,General Hospital,2023-12-24,2024-01-02,2753.98,2179.35,Recovered
+P0618,43,F,CA,Heart Disease,County Hospital,2023-11-23,2023-11-28,970.31,599.32,Recovered
+P0619,58,M,TX,Heart Disease,Regional Medical Center,2024-01-19,2024-01-26,3828.17,3095.59,Recovered
+P0620,71,F,CA,Diabetes,General Hospital,2024-06-16,2024-06-17,3228.77,2889.95,Recovered
+P0621,65,F,TX,Flu,County Hospital,2024-07-29,2024-08-09,3142.43,1591.13,Recovered
+P0622,78,F,FL,Hypertension,County Hospital,2023-02-25,2023-02-28,815.8,699.22,Recovered
+P0623,24,M,NY,Chronic Obstructive Pulmonary Disease,City Health Center,2023-07-12,2023-07-13,7005.88,3938.1,Recovered
+P0624,29,M,IL,Flu,County Hospital,2024-05-26,2024-06-06,2652.17,1813.4,Deceased
+P0625,59,M,TX,Heart Disease,County Hospital,2024-12-15,2024-12-16,4186.48,3236.49,Recovered
+P0626,7,F,NY,Hypertension,City Health Center,2023-01-09,2023-01-12,14296.59,8444.99,Recovered
+P0627,69,M,NY,Hypertension,City Health Center,2024-07-05,2024-07-15,2438.64,2026.62,Improved
+P0628,51,F,TX,Hypertension,County Hospital,2023-05-31,2023-06-10,3094.07,2777.65,Recovered
+P0629,82,M,NY,Heart Disease,County Hospital,2024-03-20,2024-03-21,3860.92,2031.23,Recovered
+P0630,56,F,FL,Heart Disease,City Health Center,2023-07-10,2023-07-17,3473.13,1984.67,Recovered
+P0631,58,F,FL,Chronic Obstructive Pulmonary Disease,City Health Center,2024-09-04,2024-09-10,7731.01,6045.91,Recovered
+P0632,55,F,FL,Heart Disease,Regional Medical Center,2023-09-23,2023-10-01,4122.59,3217.02,Recovered
+P0633,37,M,IL,Heart Disease,Mercy Medical Center,2024-06-03,2024-06-10,10992.03,7705.91,Recovered
+P0634,89,M,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-11-11,2023-11-17,1290.1,774.9,Recovered
+P0635,78,M,FL,Flu,Mercy Medical Center,2024-07-28,2024-07-29,25528.3,15710.33,Recovered
+P0636,18,F,CA,Hypertension,County Hospital,2024-11-30,2024-12-15,4227.29,2697.17,Recovered
+P0637,1,M,IL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-12-07,2023-12-14,9834.22,8780.03,Recovered
+P0638,36,F,CA,Flu,Mercy Medical Center,2023-07-03,2023-07-05,3384.86,2955.26,Recovered
+P0639,67,M,FL,Flu,Regional Medical Center,2024-04-08,2024-04-23,3467.53,2050.06,Recovered
+P0640,83,M,CA,Chronic Obstructive Pulmonary Disease,General Hospital,2024-12-08,2024-12-10,11654.89,7589.99,Recovered
+P0641,66,F,IL,Diabetes,General Hospital,2023-07-27,2023-07-30,10373.95,7518.85,Recovered
+P0642,71,M,TX,Heart Disease,General Hospital,2024-09-28,2024-10-12,4562.1,3931.87,Recovered
+P0643,73,F,NY,Diabetes,Mercy Medical Center,2024-04-15,2024-04-18,5884.58,2957.1,Recovered
+P0644,24,F,TX,Heart Disease,City Health Center,2023-10-02,2023-10-13,2095.45,1717.6,Recovered
+P0645,65,F,NY,Flu,County Hospital,2023-09-01,2023-09-04,3887.59,3372.81,Recovered
+P0646,74,M,NY,Diabetes,Regional Medical Center,2023-04-05,2023-04-10,28235.29,24937.81,Improved
+P0647,89,M,NY,Chronic Obstructive Pulmonary Disease,General Hospital,2024-05-30,2024-06-14,543.97,413.79,Recovered
+P0648,54,F,FL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-08-12,2023-08-15,5066.1,4407.77,Improved
+P0649,54,M,CA,Diabetes,County Hospital,2023-10-29,2023-11-12,4958.63,3400.36,Recovered
+P0650,87,F,CA,Diabetes,General Hospital,2024-11-20,2024-11-29,2286.21,1594.09,Recovered
+P0651,47,M,TX,Asthma,City Health Center,2023-05-25,2023-05-28,12198.64,6840.22,Improved
+P0652,40,F,IL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-11-21,2024-12-02,648.93,427.51,Recovered
+P0653,62,F,CA,Diabetes,General Hospital,2024-11-22,2024-11-23,5152.86,2576.79,Recovered
+P0654,48,M,TX,Asthma,City Health Center,2024-04-29,2024-05-13,30252.09,16245.49,Recovered
+P0655,4,M,TX,Chronic Obstructive Pulmonary Disease,General Hospital,2024-01-22,2024-02-04,19293.21,12721.15,Recovered
+P0656,30,F,FL,Flu,Regional Medical Center,2023-01-29,2023-02-02,4415.4,3659.57,Recovered
+P0657,6,M,IL,Asthma,General Hospital,2023-06-12,2023-06-18,7431.87,6362.15,Recovered
+P0658,71,F,FL,Hypertension,Mercy Medical Center,2023-12-23,2024-01-02,1336.47,1171.11,Recovered
+P0659,33,F,IL,Asthma,City Health Center,2023-10-31,2023-11-07,8022.73,5368.96,Improved
+P0660,46,M,FL,Hypertension,Mercy Medical Center,2023-09-25,2023-10-01,9655.96,8355.02,Recovered
+P0661,65,M,TX,Heart Disease,General Hospital,2024-02-03,2024-02-07,2479.07,1792.47,Recovered
+P0662,24,F,NY,Diabetes,City Health Center,2024-01-10,2024-01-17,12168.67,10512.35,Recovered
+P0663,57,M,CA,Hypertension,County Hospital,2024-09-21,2024-09-26,7922.24,4160.7,Recovered
+P0664,90,M,IL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-12-19,2024-12-30,2778.07,2015.76,Improved
+P0665,72,M,IL,Heart Disease,Mercy Medical Center,2023-09-18,2023-09-23,5233.16,2740.0,Recovered
+P0666,1,M,TX,Flu,Regional Medical Center,2024-11-27,2024-12-11,2826.63,2450.29,Recovered
+P0667,82,F,CA,Diabetes,County Hospital,2023-05-04,2023-05-16,1596.89,870.26,Recovered
+P0668,68,F,TX,Flu,County Hospital,2023-09-02,2023-09-16,1599.87,834.93,Recovered
+P0669,25,F,NY,Diabetes,Regional Medical Center,2023-07-20,2023-07-22,3473.48,2635.82,Improved
+P0670,39,F,IL,Hypertension,General Hospital,2023-09-15,2023-09-26,5144.15,4388.5,Recovered
+P0671,43,F,TX,Flu,Regional Medical Center,2024-01-17,2024-01-25,7385.58,4842.74,Improved
+P0672,72,F,CA,Asthma,Regional Medical Center,2023-09-02,2023-09-16,1972.1,1447.65,Recovered
+P0673,1,F,IL,Heart Disease,City Health Center,2023-02-14,2023-02-19,14827.09,12135.18,Recovered
+P0674,67,M,IL,Chronic Obstructive Pulmonary Disease,General Hospital,2023-02-21,2023-03-04,5613.39,4057.79,Recovered
+P0675,75,F,TX,Flu,County Hospital,2023-11-24,2023-12-03,1139.68,608.63,Recovered
+P0676,1,M,TX,Hypertension,County Hospital,2024-06-23,2024-07-06,9994.13,6260.76,Recovered
+P0677,18,M,IL,Flu,General Hospital,2024-04-25,2024-05-08,11945.33,8396.52,Recovered
+P0678,86,M,TX,Flu,Regional Medical Center,2023-12-12,2023-12-17,9179.78,5478.6,Recovered
+P0679,84,F,CA,Chronic Obstructive Pulmonary Disease,General Hospital,2024-01-26,2024-02-10,4728.3,4051.23,Recovered
+P0680,0,F,CA,Diabetes,Mercy Medical Center,2023-01-08,2023-01-10,2406.35,1450.55,Recovered
+P0681,89,M,TX,Diabetes,City Health Center,2023-02-02,2023-02-03,6843.11,4332.21,Recovered
+P0682,47,M,NY,Chronic Obstructive Pulmonary Disease,General Hospital,2024-09-29,2024-10-11,3930.73,3493.09,Recovered
+P0683,23,M,NY,Flu,General Hospital,2023-05-23,2023-05-30,10371.51,8970.87,Recovered
+P0684,27,M,CA,Flu,General Hospital,2024-07-08,2024-07-18,5124.15,4414.7,Recovered
+P0685,12,M,CA,Diabetes,Mercy Medical Center,2024-05-23,2024-06-01,2226.14,1305.6,Recovered
+P0686,76,F,TX,Flu,Mercy Medical Center,2023-05-05,2023-05-13,7634.57,6285.29,Recovered
+P0687,37,F,FL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-06-10,2023-06-22,9553.17,5560.1,Recovered
+P0688,83,F,TX,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-11-01,2023-11-10,7469.33,6430.95,Recovered
+P0689,30,F,FL,Asthma,County Hospital,2023-11-15,2023-11-21,9487.84,6291.77,Recovered
+P0690,61,M,TX,Flu,City Health Center,2024-03-03,2024-03-17,14718.66,10332.04,Recovered
+P0691,44,M,IL,Hypertension,Regional Medical Center,2024-01-27,2024-01-31,23199.52,17446.08,Recovered
+P0692,24,M,CA,Heart Disease,Regional Medical Center,2023-03-25,2023-03-27,7334.56,4174.47,Recovered
+P0693,52,F,FL,Heart Disease,Mercy Medical Center,2023-11-15,2023-11-30,7302.22,5192.46,Recovered
+P0694,54,M,NY,Diabetes,Mercy Medical Center,2023-05-14,2023-05-16,3342.11,2774.41,Improved
+P0695,28,M,TX,Chronic Obstructive Pulmonary Disease,City Health Center,2024-02-04,2024-02-19,11670.46,10041.66,Recovered
+P0696,90,M,NY,Flu,City Health Center,2024-02-15,2024-02-28,6415.79,3856.84,Recovered
+P0697,63,F,CA,Asthma,Mercy Medical Center,2024-08-22,2024-08-24,2800.3,1727.23,Recovered
+P0698,38,M,NY,Heart Disease,County Hospital,2024-02-04,2024-02-17,3991.76,2662.38,Recovered
+P0699,19,F,TX,Heart Disease,Mercy Medical Center,2023-10-26,2023-11-05,2225.95,1971.81,Improved
+P0700,49,F,TX,Flu,General Hospital,2024-09-11,2024-09-23,8020.2,4160.48,Recovered
+P0701,4,F,IL,Heart Disease,Regional Medical Center,2023-05-02,2023-05-03,946.27,659.02,Recovered
+P0702,75,M,CA,Heart Disease,County Hospital,2024-10-05,2024-10-11,3438.17,1724.61,Recovered
+P0703,51,F,IL,Diabetes,County Hospital,2024-03-29,2024-03-30,7092.62,4441.12,Recovered
+P0704,63,M,TX,Hypertension,County Hospital,2024-03-15,2024-03-28,9081.41,7751.69,Recovered
+P0705,1,F,CA,Flu,General Hospital,2023-11-11,2023-11-21,2870.67,1930.42,Deceased
+P0706,41,M,TX,Hypertension,Regional Medical Center,2024-12-04,2024-12-18,5176.74,2614.44,Recovered
+P0707,2,M,NY,Diabetes,General Hospital,2023-05-01,2023-05-15,2732.98,1799.82,Recovered
+P0708,46,M,TX,Asthma,Regional Medical Center,2023-09-22,2023-09-29,10542.74,6730.02,Recovered
+P0709,64,F,TX,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-10-19,2023-11-01,2828.98,1942.02,Improved
+P0710,40,M,TX,Flu,Regional Medical Center,2024-07-12,2024-07-13,12024.66,7067.64,Recovered
+P0711,88,M,FL,Diabetes,City Health Center,2024-12-20,2024-12-29,6796.23,5342.61,Improved
+P0712,36,F,FL,Diabetes,County Hospital,2024-05-18,2024-05-29,1921.55,1277.16,Recovered
+P0713,58,F,CA,Asthma,Regional Medical Center,2023-04-12,2023-04-18,1851.46,1309.29,Recovered
+P0714,50,F,IL,Hypertension,City Health Center,2024-12-14,2024-12-26,11485.16,5944.48,Recovered
+P0715,18,F,IL,Hypertension,Regional Medical Center,2024-05-28,2024-06-06,2247.52,1504.32,Recovered
+P0716,75,M,NY,Diabetes,City Health Center,2024-12-02,2024-12-16,8786.0,6865.96,Recovered
+P0717,70,F,CA,Flu,General Hospital,2024-05-14,2024-05-15,13154.82,10987.22,Recovered
+P0718,61,F,CA,Diabetes,City Health Center,2024-11-21,2024-12-04,1372.19,878.39,Recovered
+P0719,60,M,NY,Hypertension,Mercy Medical Center,2024-01-07,2024-01-16,4080.05,3621.09,Recovered
+P0720,27,M,CA,Chronic Obstructive Pulmonary Disease,County Hospital,2023-02-22,2023-03-03,6042.35,5116.35,Recovered
+P0721,70,M,FL,Diabetes,County Hospital,2023-08-18,2023-08-27,652.23,419.77,Improved
+P0722,45,F,FL,Flu,Mercy Medical Center,2024-12-22,2024-12-26,8105.02,4416.72,Recovered
+P0723,71,F,IL,Asthma,County Hospital,2024-03-24,2024-04-05,4557.26,3542.41,Recovered
+P0724,84,M,NY,Hypertension,Regional Medical Center,2024-05-01,2024-05-12,1694.23,1268.85,Recovered
+P0725,16,M,TX,Hypertension,Mercy Medical Center,2024-12-20,2024-12-30,8841.22,6499.01,Recovered
+P0726,31,M,NY,Heart Disease,Regional Medical Center,2024-03-14,2024-03-20,17370.46,11956.49,Recovered
+P0727,44,F,TX,Diabetes,Regional Medical Center,2024-09-24,2024-10-09,5893.54,2958.89,Recovered
+P0728,26,F,TX,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-01-25,2024-02-01,6630.32,3372.73,Recovered
+P0729,26,M,CA,Asthma,Mercy Medical Center,2023-10-24,2023-10-31,5118.93,4025.34,Recovered
+P0730,14,M,TX,Chronic Obstructive Pulmonary Disease,General Hospital,2023-01-22,2023-01-24,13399.56,10865.34,Recovered
+P0731,82,F,TX,Asthma,General Hospital,2024-08-04,2024-08-12,10068.44,8631.03,Recovered
+P0732,40,F,TX,Flu,County Hospital,2023-11-16,2023-11-24,5712.36,5015.65,Recovered
+P0733,24,F,CA,Chronic Obstructive Pulmonary Disease,City Health Center,2023-09-14,2023-09-21,9757.07,6177.43,Improved
+P0734,17,M,NY,Hypertension,County Hospital,2023-12-23,2024-01-05,1616.15,1156.27,Recovered
+P0735,16,M,NY,Chronic Obstructive Pulmonary Disease,City Health Center,2023-09-04,2023-09-16,6157.15,4268.03,Recovered
+P0736,74,F,NY,Hypertension,Regional Medical Center,2024-04-12,2024-04-13,9503.86,7509.95,Recovered
+P0737,69,F,NY,Diabetes,City Health Center,2024-10-17,2024-10-21,2735.9,1955.92,Recovered
+P0738,85,F,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-03-14,2023-03-20,3293.35,1875.13,Recovered
+P0739,60,F,FL,Flu,City Health Center,2023-07-01,2023-07-08,3523.02,2427.77,Improved
+P0740,62,F,IL,Hypertension,City Health Center,2024-04-10,2024-04-24,4025.75,2506.51,Recovered
+P0741,11,F,FL,Asthma,Mercy Medical Center,2024-05-05,2024-05-19,1599.74,1138.32,Recovered
+P0742,54,M,IL,Hypertension,General Hospital,2023-10-05,2023-10-06,3627.69,2199.55,Recovered
+P0743,89,F,TX,Hypertension,General Hospital,2024-08-11,2024-08-16,5331.44,4001.38,Recovered
+P0744,46,F,FL,Hypertension,Regional Medical Center,2024-04-15,2024-04-17,2536.4,1677.6,Deceased
+P0745,52,F,TX,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-08-06,2023-08-20,22838.84,18843.88,Recovered
+P0746,63,F,NY,Chronic Obstructive Pulmonary Disease,City Health Center,2024-11-07,2024-11-16,4986.65,4237.99,Recovered
+P0747,39,M,CA,Flu,Mercy Medical Center,2023-12-15,2023-12-18,3118.92,1988.17,Deceased
+P0748,60,M,IL,Hypertension,City Health Center,2023-08-10,2023-08-21,1677.42,1324.34,Recovered
+P0749,8,F,TX,Heart Disease,City Health Center,2024-03-08,2024-03-22,14358.45,11699.76,Recovered
+P0750,32,F,CA,Chronic Obstructive Pulmonary Disease,General Hospital,2023-10-03,2023-10-06,15963.83,12328.12,Improved
+P0751,23,F,FL,Hypertension,Mercy Medical Center,2023-07-03,2023-07-06,13620.27,10330.15,Recovered
+P0752,81,F,FL,Hypertension,County Hospital,2024-10-27,2024-10-28,10273.07,5163.69,Recovered
+P0753,24,M,TX,Diabetes,County Hospital,2024-02-15,2024-03-01,997.61,599.54,Recovered
+P0754,55,F,FL,Diabetes,City Health Center,2024-01-02,2024-01-12,2315.5,1449.23,Recovered
+P0755,15,F,FL,Asthma,County Hospital,2023-08-04,2023-08-15,12142.43,8417.69,Recovered
+P0756,51,M,TX,Asthma,Regional Medical Center,2023-09-13,2023-09-18,1246.54,1084.11,Recovered
+P0757,16,F,FL,Flu,General Hospital,2024-07-26,2024-08-03,5332.8,2731.51,Deceased
+P0758,13,F,CA,Flu,City Health Center,2024-02-26,2024-03-10,12792.45,10659.88,Improved
+P0759,56,M,CA,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-08-19,2024-08-31,32623.06,25458.26,Recovered
+P0760,48,M,FL,Diabetes,Mercy Medical Center,2024-09-22,2024-09-26,7010.34,4641.82,Recovered
+P0761,23,F,NY,Diabetes,General Hospital,2023-04-12,2023-04-13,2822.44,1518.59,Improved
+P0762,4,M,FL,Hypertension,City Health Center,2024-07-06,2024-07-11,13334.36,8736.2,Improved
+P0763,2,F,NY,Asthma,Mercy Medical Center,2023-01-28,2023-02-01,2829.75,1526.25,Recovered
+P0764,33,M,IL,Asthma,General Hospital,2023-11-05,2023-11-12,3666.19,2905.46,Recovered
+P0765,46,F,IL,Asthma,Mercy Medical Center,2024-02-11,2024-02-13,2806.59,1636.84,Recovered
+P0766,87,M,CA,Hypertension,General Hospital,2024-02-16,2024-02-20,3405.17,2915.5,Deceased
+P0767,57,M,CA,Flu,Mercy Medical Center,2024-11-20,2024-11-27,4806.06,3347.59,Improved
+P0768,79,M,IL,Flu,General Hospital,2024-11-06,2024-11-18,3983.16,2996.55,Recovered
+P0769,35,F,NY,Flu,City Health Center,2024-03-01,2024-03-07,2709.43,1470.55,Deceased
+P0770,77,F,FL,Diabetes,Regional Medical Center,2023-09-11,2023-09-20,3873.54,2673.51,Recovered
+P0771,12,F,FL,Hypertension,General Hospital,2023-07-29,2023-08-11,30546.45,24113.29,Recovered
+P0772,35,M,IL,Heart Disease,Regional Medical Center,2023-04-25,2023-05-04,7405.55,6472.37,Recovered
+P0773,30,F,NY,Chronic Obstructive Pulmonary Disease,County Hospital,2024-08-03,2024-08-10,1307.91,1092.53,Deceased
+P0774,50,F,CA,Asthma,Mercy Medical Center,2024-07-23,2024-07-29,2320.13,1800.43,Improved
+P0775,39,M,IL,Hypertension,General Hospital,2024-09-12,2024-09-16,1124.08,684.39,Improved
+P0776,79,M,TX,Heart Disease,County Hospital,2024-03-16,2024-03-17,2625.7,1963.5,Recovered
+P0777,3,F,IL,Heart Disease,General Hospital,2024-08-09,2024-08-21,11917.42,9399.73,Recovered
+P0778,60,F,NY,Diabetes,County Hospital,2023-11-28,2023-12-04,3262.16,1933.7,Recovered
+P0779,30,M,FL,Hypertension,Regional Medical Center,2023-09-20,2023-10-03,5296.2,3592.78,Recovered
+P0780,39,F,IL,Diabetes,General Hospital,2024-04-03,2024-04-07,2707.19,1468.33,Deceased
+P0781,24,M,TX,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-02-16,2023-02-17,1665.32,997.25,Recovered
+P0782,89,M,IL,Flu,Regional Medical Center,2023-02-12,2023-02-25,4172.92,3298.75,Recovered
+P0783,35,F,CA,Diabetes,Regional Medical Center,2023-11-17,2023-11-30,2510.8,1503.69,Recovered
+P0784,32,M,TX,Chronic Obstructive Pulmonary Disease,County Hospital,2023-07-10,2023-07-12,19719.56,16485.06,Recovered
+P0785,65,M,TX,Heart Disease,City Health Center,2024-12-01,2024-12-13,3695.85,3053.54,Recovered
+P0786,27,F,IL,Asthma,City Health Center,2023-05-02,2023-05-12,2688.68,1678.08,Recovered
+P0787,33,M,FL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-08-08,2023-08-17,9715.74,7088.64,Recovered
+P0788,74,M,CA,Heart Disease,County Hospital,2023-12-10,2023-12-25,2709.94,1553.58,Recovered
+P0789,34,F,TX,Heart Disease,City Health Center,2024-03-25,2024-03-31,6283.01,3383.85,Improved
+P0790,58,M,NY,Hypertension,City Health Center,2023-03-03,2023-03-14,2655.31,1970.5,Recovered
+P0791,21,M,FL,Diabetes,Regional Medical Center,2023-11-01,2023-11-14,3306.71,2490.36,Improved
+P0792,2,F,IL,Asthma,Mercy Medical Center,2023-10-07,2023-10-18,7935.93,4094.33,Recovered
+P0793,16,M,CA,Flu,City Health Center,2023-09-06,2023-09-18,3385.5,2420.12,Recovered
+P0794,58,M,IL,Diabetes,City Health Center,2023-03-06,2023-03-21,5128.23,3433.87,Improved
+P0795,66,M,FL,Flu,General Hospital,2023-11-07,2023-11-14,3880.08,2934.64,Improved
+P0796,68,F,FL,Flu,General Hospital,2023-03-22,2023-03-26,11057.22,9934.0,Recovered
+P0797,49,F,IL,Asthma,Mercy Medical Center,2024-11-15,2024-11-29,5880.62,3208.61,Recovered
+P0798,57,F,IL,Chronic Obstructive Pulmonary Disease,City Health Center,2024-07-12,2024-07-15,2953.32,1975.95,Improved
+P0799,67,M,NY,Hypertension,General Hospital,2024-06-28,2024-07-13,1260.3,1114.69,Recovered
+P0800,77,F,NY,Heart Disease,City Health Center,2023-01-03,2023-01-07,4071.47,2235.27,Recovered
+P0801,12,F,TX,Flu,Regional Medical Center,2024-01-09,2024-01-19,1487.28,1224.69,Recovered
+P0802,63,F,IL,Flu,City Health Center,2023-11-01,2023-11-12,6449.06,3554.45,Recovered
+P0803,9,F,FL,Flu,City Health Center,2023-11-13,2023-11-16,6650.52,3932.23,Deceased
+P0804,40,F,FL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-04-11,2023-04-13,8175.07,6189.55,Deceased
+P0805,50,M,FL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-04-08,2023-04-09,2077.88,1488.31,Recovered
+P0806,69,M,NY,Asthma,Regional Medical Center,2024-07-03,2024-07-04,5919.59,5267.4,Recovered
+P0807,86,M,FL,Flu,County Hospital,2024-05-04,2024-05-12,6518.73,5386.18,Improved
+P0808,24,F,CA,Flu,Regional Medical Center,2024-05-29,2024-06-11,14243.8,7768.93,Deceased
+P0809,58,M,TX,Flu,General Hospital,2023-06-14,2023-06-22,12998.61,8343.18,Recovered
+P0810,7,M,CA,Flu,City Health Center,2023-07-31,2023-08-04,32031.2,17805.61,Recovered
+P0811,24,M,TX,Asthma,General Hospital,2024-01-16,2024-01-23,2587.04,1519.42,Improved
+P0812,56,M,CA,Flu,City Health Center,2023-07-27,2023-08-08,9411.85,5111.47,Recovered
+P0813,31,M,CA,Hypertension,Mercy Medical Center,2024-10-08,2024-10-22,1411.22,1064.51,Recovered
+P0814,57,F,TX,Hypertension,Regional Medical Center,2023-04-26,2023-05-02,4186.91,3130.34,Recovered
+P0815,39,F,NY,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-04-09,2024-04-22,3148.65,2577.51,Deceased
+P0816,48,M,CA,Diabetes,Mercy Medical Center,2023-08-27,2023-09-03,4151.83,3663.74,Recovered
+P0817,25,M,IL,Asthma,County Hospital,2023-02-27,2023-03-06,9353.9,7061.15,Recovered
+P0818,22,F,NY,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2023-02-07,2023-02-10,9060.43,5393.8,Recovered
+P0819,48,M,IL,Heart Disease,City Health Center,2023-12-16,2023-12-31,3571.84,3141.81,Recovered
+P0820,54,M,FL,Heart Disease,Mercy Medical Center,2024-05-08,2024-05-17,2934.66,2527.48,Recovered
+P0821,27,F,TX,Hypertension,Regional Medical Center,2024-11-27,2024-12-11,13161.2,7861.01,Recovered
+P0822,88,M,NY,Asthma,County Hospital,2023-12-04,2023-12-16,7861.1,4402.93,Improved
+P0823,52,F,TX,Diabetes,General Hospital,2023-07-27,2023-08-08,9646.22,8583.98,Recovered
+P0824,54,F,CA,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-05-14,2024-05-27,7759.64,6783.51,Recovered
+P0825,23,M,TX,Diabetes,Mercy Medical Center,2023-01-14,2023-01-22,2009.15,1749.79,Recovered
+P0826,50,F,NY,Heart Disease,County Hospital,2024-09-06,2024-09-18,12736.19,8720.14,Improved
+P0827,3,F,NY,Asthma,Regional Medical Center,2024-12-21,2024-12-26,4388.88,3541.27,Recovered
+P0828,65,F,TX,Chronic Obstructive Pulmonary Disease,General Hospital,2023-02-11,2023-02-16,1683.64,1065.73,Recovered
+P0829,29,M,CA,Diabetes,County Hospital,2024-06-26,2024-07-07,1600.11,1397.23,Deceased
+P0830,37,M,FL,Flu,Mercy Medical Center,2024-04-26,2024-05-03,7198.39,5293.88,Recovered
+P0831,62,F,TX,Heart Disease,City Health Center,2024-05-15,2024-05-24,7170.05,4339.75,Recovered
+P0832,28,F,FL,Hypertension,Mercy Medical Center,2023-04-23,2023-04-29,3691.7,2925.02,Recovered
+P0833,61,M,IL,Chronic Obstructive Pulmonary Disease,General Hospital,2024-12-01,2024-12-09,16768.3,9660.71,Recovered
+P0834,30,F,FL,Hypertension,City Health Center,2023-11-28,2023-12-11,6467.35,5023.46,Recovered
+P0835,14,F,NY,Hypertension,Mercy Medical Center,2023-04-04,2023-04-14,10088.58,8226.04,Deceased
+P0836,50,M,CA,Chronic Obstructive Pulmonary Disease,City Health Center,2024-12-25,2025-01-02,9766.26,5119.18,Recovered
+P0837,62,M,FL,Diabetes,Regional Medical Center,2023-04-06,2023-04-15,12963.98,9464.91,Recovered
+P0838,36,M,IL,Diabetes,Regional Medical Center,2024-08-21,2024-08-23,5493.41,4090.15,Recovered
+P0839,44,M,CA,Chronic Obstructive Pulmonary Disease,County Hospital,2024-09-04,2024-09-06,2421.3,2129.73,Recovered
+P0840,35,M,FL,Flu,Mercy Medical Center,2024-12-02,2024-12-09,6852.95,4399.26,Recovered
+P0841,24,F,IL,Diabetes,City Health Center,2024-04-03,2024-04-06,2471.44,1517.22,Recovered
+P0842,81,F,FL,Chronic Obstructive Pulmonary Disease,General Hospital,2023-04-29,2023-05-04,8796.47,5359.77,Recovered
+P0843,19,F,CA,Heart Disease,City Health Center,2024-01-26,2024-01-30,7006.45,5932.45,Improved
+P0844,15,M,TX,Diabetes,City Health Center,2023-07-19,2023-07-23,6134.94,4216.1,Recovered
+P0845,20,M,IL,Chronic Obstructive Pulmonary Disease,General Hospital,2024-11-11,2024-11-25,5831.74,3043.49,Recovered
+P0846,48,F,CA,Diabetes,General Hospital,2023-04-14,2023-04-29,1235.41,738.55,Recovered
+P0847,12,M,FL,Heart Disease,City Health Center,2024-04-22,2024-05-07,5479.32,4642.81,Recovered
+P0848,0,M,FL,Diabetes,Regional Medical Center,2023-09-09,2023-09-16,2417.65,1716.49,Improved
+P0849,10,M,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2024-08-30,2024-09-11,6960.63,4459.89,Recovered
+P0850,43,F,TX,Asthma,Regional Medical Center,2023-12-08,2023-12-16,9518.96,7643.75,Improved
+P0851,29,M,IL,Diabetes,City Health Center,2024-01-04,2024-01-07,5393.69,3254.35,Improved
+P0852,74,F,NY,Chronic Obstructive Pulmonary Disease,County Hospital,2024-03-21,2024-04-03,9647.65,7788.01,Recovered
+P0853,37,F,IL,Asthma,City Health Center,2024-08-27,2024-09-09,2624.27,1881.36,Recovered
+P0854,17,M,TX,Flu,General Hospital,2024-05-07,2024-05-21,2044.83,1026.53,Recovered
+P0855,43,M,FL,Diabetes,County Hospital,2023-03-07,2023-03-22,6074.86,3657.98,Improved
+P0856,75,F,IL,Flu,Regional Medical Center,2024-02-10,2024-02-15,3568.52,2441.82,Recovered
+P0857,21,F,TX,Heart Disease,County Hospital,2023-06-05,2023-06-18,6698.61,5767.75,Improved
+P0858,2,F,TX,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-06-28,2024-07-08,6680.02,3560.69,Recovered
+P0859,58,F,TX,Hypertension,County Hospital,2024-02-25,2024-03-04,8030.71,6182.84,Recovered
+P0860,24,F,IL,Heart Disease,Mercy Medical Center,2024-07-26,2024-08-02,7024.24,5130.89,Recovered
+P0861,8,M,IL,Asthma,County Hospital,2023-03-22,2023-03-30,6546.18,4513.75,Deceased
+P0862,76,F,IL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2024-07-03,2024-07-13,7685.12,5918.64,Improved
+P0863,9,F,FL,Diabetes,County Hospital,2023-05-03,2023-05-16,4406.74,2730.45,Recovered
+P0864,20,M,CA,Heart Disease,Mercy Medical Center,2023-10-14,2023-10-21,1542.02,866.8,Recovered
+P0865,32,F,FL,Hypertension,General Hospital,2024-01-11,2024-01-18,1635.43,904.66,Recovered
+P0866,81,F,IL,Chronic Obstructive Pulmonary Disease,City Health Center,2023-12-30,2024-01-12,2220.14,1175.32,Deceased
+P0867,45,F,IL,Heart Disease,Mercy Medical Center,2023-07-17,2023-07-25,5629.84,4226.46,Recovered
+P0868,36,F,FL,Heart Disease,Regional Medical Center,2024-02-22,2024-02-28,5086.22,3096.88,Recovered
+P0869,7,M,TX,Flu,City Health Center,2024-11-23,2024-11-24,25849.06,18342.96,Recovered
+P0870,70,F,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2024-11-03,2024-11-16,10582.53,5598.96,Recovered
+P0871,66,M,CA,Diabetes,City Health Center,2024-04-28,2024-05-05,6346.94,4498.35,Recovered
+P0872,21,M,FL,Heart Disease,Mercy Medical Center,2024-06-27,2024-07-11,2671.39,2240.19,Improved
+P0873,45,F,CA,Hypertension,Mercy Medical Center,2023-02-26,2023-03-10,5954.73,4138.31,Recovered
+P0874,18,F,NY,Hypertension,General Hospital,2024-11-15,2024-11-30,13876.79,9027.47,Recovered
+P0875,70,M,FL,Hypertension,Mercy Medical Center,2024-12-08,2024-12-18,3949.38,2884.67,Recovered
+P0876,41,F,TX,Heart Disease,Mercy Medical Center,2023-07-19,2023-07-20,4020.38,2192.76,Recovered
+P0877,21,F,TX,Heart Disease,General Hospital,2023-11-22,2023-12-01,5040.17,3304.35,Recovered
+P0878,42,F,IL,Hypertension,County Hospital,2024-05-17,2024-05-20,6377.94,4100.12,Deceased
+P0879,17,M,CA,Flu,County Hospital,2024-03-06,2024-03-16,2523.91,1879.56,Recovered
+P0880,84,M,CA,Asthma,City Health Center,2024-12-26,2024-12-29,5949.05,2975.18,Recovered
+P0881,14,F,FL,Hypertension,General Hospital,2023-08-16,2023-08-20,3128.47,1834.92,Recovered
+P0882,51,F,IL,Hypertension,General Hospital,2024-11-19,2024-11-24,8323.64,7154.62,Recovered
+P0883,63,F,CA,Heart Disease,Mercy Medical Center,2024-08-24,2024-08-29,2002.78,1725.9,Recovered
+P0884,84,F,TX,Diabetes,Mercy Medical Center,2024-02-01,2024-02-16,14224.23,11757.72,Recovered
+P0885,21,F,CA,Hypertension,City Health Center,2024-09-12,2024-09-15,1488.07,825.96,Recovered
+P0886,61,F,IL,Flu,General Hospital,2023-12-22,2023-12-28,24342.47,15419.99,Recovered
+P0887,54,M,TX,Asthma,County Hospital,2023-03-16,2023-03-30,5531.24,3852.16,Improved
+P0888,74,F,FL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-12-25,2025-01-04,3753.59,2028.41,Recovered
+P0889,22,F,FL,Asthma,City Health Center,2024-05-22,2024-06-03,4170.37,2163.42,Recovered
+P0890,24,M,FL,Asthma,City Health Center,2023-03-30,2023-04-09,1071.36,950.06,Recovered
+P0891,35,M,IL,Heart Disease,County Hospital,2024-08-21,2024-08-28,3954.51,3540.65,Recovered
+P0892,58,M,NY,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-02-14,2024-02-28,2725.71,1738.27,Improved
+P0893,40,F,IL,Flu,Mercy Medical Center,2024-03-24,2024-04-08,2036.57,1158.16,Recovered
+P0894,75,M,TX,Diabetes,City Health Center,2024-02-22,2024-02-28,5906.11,4368.26,Recovered
+P0895,63,F,IL,Asthma,General Hospital,2023-08-04,2023-08-16,8534.95,7371.73,Recovered
+P0896,46,F,NY,Heart Disease,County Hospital,2023-07-23,2023-07-31,1825.22,1340.3,Recovered
+P0897,82,F,CA,Asthma,Mercy Medical Center,2024-08-15,2024-08-26,20588.96,15473.47,Improved
+P0898,85,M,IL,Asthma,General Hospital,2023-09-11,2023-09-12,9468.2,6332.87,Improved
+P0899,82,F,CA,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-09-02,2023-09-12,28945.66,24753.06,Recovered
+P0900,15,M,FL,Diabetes,Mercy Medical Center,2024-09-01,2024-09-09,2797.62,1885.27,Recovered
+P0901,7,F,IL,Asthma,City Health Center,2024-08-13,2024-08-21,3912.26,2152.28,Recovered
+P0902,37,F,TX,Diabetes,City Health Center,2023-04-13,2023-04-17,13032.12,8255.15,Recovered
+P0903,67,F,IL,Heart Disease,City Health Center,2024-10-22,2024-11-01,5256.73,3727.02,Recovered
+P0904,69,F,CA,Hypertension,County Hospital,2023-10-20,2023-10-22,6023.99,4813.6,Recovered
+P0905,30,F,IL,Flu,City Health Center,2023-11-18,2023-12-03,6470.08,4432.24,Recovered
+P0906,77,F,IL,Hypertension,Mercy Medical Center,2023-05-19,2023-05-28,2478.65,1792.8,Improved
+P0907,1,F,NY,Chronic Obstructive Pulmonary Disease,City Health Center,2023-04-19,2023-04-29,8570.92,5415.58,Deceased
+P0908,33,M,CA,Flu,City Health Center,2024-12-10,2024-12-24,5042.2,3227.75,Recovered
+P0909,4,M,IL,Hypertension,County Hospital,2023-12-16,2023-12-31,3101.38,1998.66,Deceased
+P0910,13,M,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2024-12-22,2024-12-23,21618.46,18299.25,Recovered
+P0911,76,M,CA,Asthma,General Hospital,2023-11-05,2023-11-12,21768.11,15529.03,Recovered
+P0912,10,F,CA,Diabetes,General Hospital,2024-01-15,2024-01-21,2440.18,1314.3,Improved
+P0913,5,M,TX,Hypertension,City Health Center,2024-12-21,2024-12-25,15680.66,12801.59,Recovered
+P0914,77,F,TX,Heart Disease,Regional Medical Center,2024-01-31,2024-02-03,3326.04,2550.63,Recovered
+P0915,38,M,FL,Diabetes,Regional Medical Center,2023-03-29,2023-04-08,1823.87,1163.7,Recovered
+P0916,38,M,TX,Flu,General Hospital,2023-10-05,2023-10-14,5891.93,3115.45,Recovered
+P0917,87,M,IL,Asthma,County Hospital,2023-01-24,2023-02-08,3625.49,2769.45,Recovered
+P0918,3,M,IL,Heart Disease,County Hospital,2023-10-17,2023-10-24,12001.83,9762.15,Recovered
+P0919,60,F,TX,Diabetes,City Health Center,2024-05-09,2024-05-20,1785.31,1425.26,Recovered
+P0920,38,F,IL,Asthma,County Hospital,2023-05-22,2023-05-23,4407.54,2727.14,Recovered
+P0921,89,F,CA,Diabetes,Regional Medical Center,2024-08-08,2024-08-12,7537.15,5329.78,Recovered
+P0922,51,F,CA,Chronic Obstructive Pulmonary Disease,City Health Center,2023-09-29,2023-10-09,1448.64,1279.04,Recovered
+P0923,32,F,TX,Asthma,City Health Center,2023-07-21,2023-08-02,2623.7,1483.19,Recovered
+P0924,6,M,FL,Asthma,City Health Center,2023-11-23,2023-11-30,3040.26,2597.1,Deceased
+P0925,21,F,IL,Chronic Obstructive Pulmonary Disease,Regional Medical Center,2023-05-25,2023-06-07,1313.44,669.85,Recovered
+P0926,50,F,CA,Heart Disease,Mercy Medical Center,2024-11-21,2024-11-26,4707.28,3835.34,Improved
+P0927,56,F,CA,Asthma,City Health Center,2024-12-09,2024-12-18,3604.91,3118.37,Recovered
+P0928,3,M,IL,Asthma,General Hospital,2023-11-04,2023-11-14,2929.19,1653.4,Recovered
+P0929,86,F,FL,Asthma,County Hospital,2024-08-24,2024-08-26,3065.86,1781.1,Recovered
+P0930,4,F,IL,Flu,Mercy Medical Center,2024-02-10,2024-02-16,13912.38,11498.54,Recovered
+P0931,83,F,CA,Asthma,County Hospital,2024-05-22,2024-05-28,804.62,554.67,Recovered
+P0932,38,F,CA,Hypertension,General Hospital,2024-03-30,2024-04-13,3530.54,3012.13,Recovered
+P0933,85,F,TX,Heart Disease,City Health Center,2023-01-12,2023-01-21,8076.33,4091.21,Recovered
+P0934,67,F,NY,Diabetes,General Hospital,2024-05-28,2024-06-01,3383.09,1855.33,Recovered
+P0935,40,M,TX,Chronic Obstructive Pulmonary Disease,General Hospital,2023-06-04,2023-06-19,4663.85,2992.23,Recovered
+P0936,26,M,IL,Asthma,General Hospital,2023-06-19,2023-06-30,3132.59,2693.38,Recovered
+P0937,64,M,TX,Flu,County Hospital,2024-04-17,2024-04-21,4776.62,4069.63,Recovered
+P0938,41,M,NY,Hypertension,County Hospital,2023-12-28,2023-12-31,2170.81,1570.19,Recovered
+P0939,75,M,CA,Diabetes,General Hospital,2024-06-09,2024-06-18,2135.49,1476.71,Recovered
+P0940,66,M,CA,Chronic Obstructive Pulmonary Disease,City Health Center,2023-08-13,2023-08-26,4623.99,2435.57,Recovered
+P0941,18,M,IL,Asthma,Regional Medical Center,2023-11-18,2023-11-20,5798.9,4808.4,Recovered
+P0942,10,M,IL,Flu,General Hospital,2024-08-03,2024-08-05,13246.85,7390.67,Recovered
+P0943,40,F,NY,Heart Disease,City Health Center,2023-12-10,2023-12-12,11622.88,6777.49,Improved
+P0944,51,M,NY,Heart Disease,County Hospital,2023-09-26,2023-10-08,9143.98,5232.14,Recovered
+P0945,3,M,IL,Chronic Obstructive Pulmonary Disease,County Hospital,2023-10-23,2023-10-28,2149.62,1428.5,Improved
+P0946,38,F,FL,Heart Disease,County Hospital,2024-11-13,2024-11-25,7074.23,5053.51,Recovered
+P0947,78,M,IL,Flu,City Health Center,2023-01-26,2023-01-28,7011.78,5815.49,Recovered
+P0948,39,M,NY,Asthma,Mercy Medical Center,2024-01-14,2024-01-26,1584.07,1054.92,Improved
+P0949,66,M,FL,Chronic Obstructive Pulmonary Disease,County Hospital,2024-12-18,2024-12-25,15804.84,9690.73,Recovered
+P0950,41,M,NY,Flu,Mercy Medical Center,2023-07-08,2023-07-13,4284.55,2649.01,Improved
+P0951,88,M,FL,Flu,City Health Center,2024-10-19,2024-10-23,6872.89,5688.53,Recovered
+P0952,77,M,CA,Diabetes,General Hospital,2023-05-23,2023-05-29,7195.5,6142.47,Recovered
+P0953,27,M,IL,Heart Disease,City Health Center,2024-12-12,2024-12-16,6798.01,5655.99,Recovered
+P0954,59,F,FL,Chronic Obstructive Pulmonary Disease,City Health Center,2024-05-17,2024-05-19,1860.34,1557.94,Recovered
+P0955,64,F,TX,Heart Disease,City Health Center,2023-07-13,2023-07-25,7281.3,5273.78,Recovered
+P0956,67,M,IL,Asthma,Mercy Medical Center,2023-12-16,2023-12-18,3870.2,3345.77,Recovered
+P0957,58,M,TX,Flu,City Health Center,2024-06-25,2024-07-04,1771.62,1002.81,Recovered
+P0958,90,F,IL,Diabetes,City Health Center,2024-07-10,2024-07-22,4109.76,3648.54,Improved
+P0959,29,F,TX,Hypertension,General Hospital,2023-04-06,2023-04-10,509.92,432.92,Recovered
+P0960,8,F,FL,Chronic Obstructive Pulmonary Disease,General Hospital,2023-10-24,2023-10-29,1531.95,971.22,Recovered
+P0961,7,F,IL,Heart Disease,Regional Medical Center,2023-03-23,2023-04-07,7830.06,6474.34,Recovered
+P0962,0,F,CA,Flu,County Hospital,2024-06-22,2024-06-27,20045.96,11571.84,Recovered
+P0963,45,F,CA,Diabetes,General Hospital,2024-08-04,2024-08-10,25784.26,13575.64,Recovered
+P0964,45,F,NY,Hypertension,Mercy Medical Center,2023-11-23,2023-12-03,7130.05,6007.23,Recovered
+P0965,79,F,CA,Asthma,General Hospital,2023-01-14,2023-01-15,1120.75,938.98,Recovered
+P0966,43,M,IL,Asthma,Mercy Medical Center,2023-09-07,2023-09-08,3935.06,3212.92,Recovered
+P0967,86,M,TX,Flu,County Hospital,2023-03-08,2023-03-17,3067.34,2728.85,Recovered
+P0968,46,F,FL,Flu,Mercy Medical Center,2024-11-07,2024-11-16,6367.14,3534.96,Recovered
+P0969,54,F,IL,Flu,Mercy Medical Center,2024-07-30,2024-08-10,1230.47,727.3,Improved
+P0970,6,F,FL,Heart Disease,General Hospital,2024-10-02,2024-10-10,4534.74,2822.35,Recovered
+P0971,31,F,FL,Hypertension,City Health Center,2024-03-23,2024-03-27,2281.02,1888.62,Recovered
+P0972,59,F,FL,Chronic Obstructive Pulmonary Disease,City Health Center,2023-12-17,2023-12-27,4279.02,2361.4,Recovered
+P0973,4,F,IL,Heart Disease,City Health Center,2023-05-15,2023-05-25,1231.17,1054.55,Recovered
+P0974,44,M,FL,Hypertension,Regional Medical Center,2023-12-28,2024-01-03,3223.39,2675.37,Recovered
+P0975,32,M,FL,Hypertension,County Hospital,2023-03-28,2023-04-09,2706.26,2040.25,Recovered
+P0976,1,M,CA,Flu,County Hospital,2024-10-23,2024-10-26,15666.41,12277.14,Recovered
+P0977,68,M,TX,Hypertension,Mercy Medical Center,2023-09-25,2023-09-26,1345.56,687.17,Deceased
+P0978,29,F,CA,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-05-14,2024-05-20,5311.53,3939.13,Recovered
+P0979,17,M,NY,Asthma,Mercy Medical Center,2023-06-11,2023-06-18,845.04,624.07,Recovered
+P0980,55,F,NY,Flu,City Health Center,2023-09-01,2023-09-14,1700.24,1003.7,Recovered
+P0981,74,F,NY,Hypertension,City Health Center,2024-06-04,2024-06-07,5494.54,2758.11,Recovered
+P0982,58,M,NY,Flu,Mercy Medical Center,2023-11-27,2023-12-05,8669.05,6976.49,Recovered
+P0983,48,F,IL,Flu,General Hospital,2023-03-01,2023-03-07,4272.23,3217.62,Recovered
+P0984,26,F,FL,Diabetes,County Hospital,2024-03-19,2024-04-01,11410.51,9875.85,Recovered
+P0985,30,F,IL,Diabetes,Regional Medical Center,2024-07-03,2024-07-08,15747.69,13904.09,Recovered
+P0986,18,F,NY,Chronic Obstructive Pulmonary Disease,County Hospital,2023-06-28,2023-07-09,8095.35,5117.68,Recovered
+P0987,61,M,FL,Hypertension,County Hospital,2023-02-19,2023-02-21,5512.58,2861.53,Recovered
+P0988,43,F,CA,Heart Disease,General Hospital,2023-07-12,2023-07-17,3748.4,2051.71,Recovered
+P0989,52,F,CA,Diabetes,Mercy Medical Center,2023-09-20,2023-10-01,3202.79,2779.51,Recovered
+P0990,46,M,TX,Chronic Obstructive Pulmonary Disease,City Health Center,2023-06-20,2023-06-22,4321.67,3488.29,Recovered
+P0991,66,M,FL,Flu,County Hospital,2023-03-22,2023-03-25,6048.82,3433.38,Recovered
+P0992,41,M,FL,Asthma,Mercy Medical Center,2024-05-08,2024-05-09,4823.08,3299.49,Recovered
+P0993,43,M,NY,Heart Disease,County Hospital,2024-01-31,2024-02-06,6038.01,4222.81,Recovered
+P0994,56,M,FL,Chronic Obstructive Pulmonary Disease,General Hospital,2023-05-13,2023-05-22,2430.34,1802.74,Recovered
+P0995,56,M,TX,Heart Disease,County Hospital,2024-05-24,2024-06-02,3254.78,2779.61,Recovered
+P0996,48,F,FL,Diabetes,Mercy Medical Center,2023-02-19,2023-02-22,4648.15,3839.33,Recovered
+P0997,43,M,IL,Chronic Obstructive Pulmonary Disease,Mercy Medical Center,2024-12-15,2024-12-19,3252.73,2781.84,Recovered
+P0998,43,F,NY,Flu,General Hospital,2023-02-08,2023-02-19,5906.52,4509.17,Recovered
+P0999,36,F,NY,Diabetes,County Hospital,2024-05-18,2024-05-23,752.54,487.6,Recovered
+P1000,5,F,CA,Asthma,Mercy Medical Center,2023-11-22,2023-11-23,1565.71,1309.95,Improved
