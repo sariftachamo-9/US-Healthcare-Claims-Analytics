@@ -1,8 +1,6 @@
-<<<<<<< HEAD
-# US-Healthcare-Claims-Analytics
-This project simple explain about "US Healthcare Claims Analytics" using the random data of the people's living inside  CA ,FL, IL, NY, TX in the US
-=======
-# Mini US Healthcare Analytics Project – Quick Start Guide
+# US Healthcare Claims Analytics
+A comprehensive analytics dashboard with synthetic dataset.
+
 
 ## Overview
 This guide walks you through building a portfolio‑grade Power BI dashboard using a synthetic healthcare claims dataset.
