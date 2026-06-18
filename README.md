@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+# US-Healthcare-Claims-Analytics
+This project simple explain about "US Healthcare Claims Analytics" using the random data of the people's living inside  CA ,FL, IL, NY, TX in the US
+=======
 # Mini US Healthcare Analytics Project – Quick Start Guide
 
 ## Overview
@@ -107,3 +111,4 @@ Add **Slicers** for **State**, **Disease**, **Hospital**, and **Gender**. Set vi
 - Mock‑up PNGs for the three dashboard pages (found in the same folder).
 
 Enjoy building your analytics dashboard!
+>>>>>>> 74674a3 (Initialize project with full dashboard and dataset)
